@@ -7822,6 +7822,318 @@
         "answerVerified": true,
         "format": "إعادة صياغة أو ترجمة؛ الخيارات والشرح من إعدادنا."
       }
+    },
+    {
+      "id": 344,
+      "category": "السلامة والصحة وجودة المنتج",
+      "question": "وجدت عبوات غير ثابتة على حافة الرف. ما الإجراء المناسب؟",
+      "answer": "ضبط وضع العبوات بحيث تستقر دون سقوط",
+      "options": [
+        "ضبط وضع العبوات بحيث تستقر دون سقوط",
+        "إضافة طبقة أخرى فوقها",
+        "تركها للمناوبة التالية",
+        "إخفاء الرف بملصق"
+      ],
+      "explanation": "أعد توزيع العبوات على سطح ثابت مناسب لأحجامها.",
+      "relevance": "core",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "mihaniFull"
+      ],
+      "publishedSource": {
+        "sourceId": "mihaniFull",
+        "locator": "مراجعة المحاولة، السؤال 1 (ترتيب متغير)",
+        "scope": "profession",
+        "answerVerified": true,
+        "format": "إعادة صياغة؛ الخيارات والشرح من إعدادنا."
+      }
+    },
+    {
+      "id": 345,
+      "category": "الأسعار والترويج والمبيعات",
+      "question": "إذا استُخدمت لصنف بطاقة تسعير تخص صنفاً شبيهاً، فما النتيجة المحتملة؟",
+      "answer": "سعر غير مطابق عند البيع",
+      "options": [
+        "سعر غير مطابق عند البيع",
+        "زيادة توافر الصنف",
+        "تحسن جودة العبوة",
+        "صرف المنتج من المخزن آلياً"
+      ],
+      "explanation": "يجب أن يكون رمز الصنف والبطاقة والسعر متطابقين.",
+      "relevance": "core",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "mihaniFull"
+      ],
+      "publishedSource": {
+        "sourceId": "mihaniFull",
+        "locator": "مراجعة المحاولة، السؤال 2 (ترتيب متغير)",
+        "scope": "profession",
+        "answerVerified": true,
+        "format": "إعادة صياغة؛ الخيارات والشرح من إعدادنا."
+      }
+    },
+    {
+      "id": 346,
+      "category": "التقارير والتنفيذ والمتابعة",
+      "question": "وصل إلى المنسق مخطط عرض جديد بدلاً من المخطط السابق. ماذا يفعل؟",
+      "answer": "ينفذه وفق التكليف ويحدّث بيانات العرض",
+      "options": [
+        "ينفذه وفق التكليف ويحدّث بيانات العرض",
+        "يُبقي الترتيب القديم دائماً",
+        "يستبدل الأصناف دون إذن",
+        "يغير الأسعار من تلقاء نفسه"
+      ],
+      "explanation": "يُراجع التغييرات المطلوبة مع المشرف ثم يتحقق من تنفيذها.",
+      "relevance": "core",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "mihaniFull"
+      ],
+      "publishedSource": {
+        "sourceId": "mihaniFull",
+        "locator": "مراجعة المحاولة، السؤال 4 (ترتيب متغير)",
+        "scope": "profession",
+        "answerVerified": true,
+        "format": "إعادة صياغة؛ الخيارات والشرح من إعدادنا."
+      }
+    },
+    {
+      "id": 347,
+      "category": "خدمة العملاء وسلوك العمل",
+      "question": "لماذا تبيّن للمتسوق الأصناف التي يشملها الخصم والمدة المحددة؟",
+      "answer": "حتى يشتري بناءً على فهم صحيح للعرض",
+      "options": [
+        "حتى يشتري بناءً على فهم صحيح للعرض",
+        "لمنع المقارنة بين المنتجات",
+        "لزيادة ازدحام الممر",
+        "لإخفاء التكلفة النهائية"
+      ],
+      "explanation": "المعلومات الواضحة تمنع توقعات خاطئة عند الدفع.",
+      "relevance": "core",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "mihaniFull"
+      ],
+      "publishedSource": {
+        "sourceId": "mihaniFull",
+        "locator": "مراجعة المحاولة، السؤال 6 (ترتيب متغير)",
+        "scope": "profession",
+        "answerVerified": true,
+        "format": "إعادة صياغة؛ الخيارات والشرح من إعدادنا."
+      }
+    },
+    {
+      "id": 348,
+      "category": "السلامة والصحة وجودة المنتج",
+      "question": "استُبعدت عبوة معيبة من منطقة البيع، كيف تُدار بعد ذلك؟",
+      "answer": "تفصل عن السليم وتسجّل حالتها",
+      "options": [
+        "تفصل عن السليم وتسجّل حالتها",
+        "توضع ضمن المنتجات الجديدة",
+        "تعاد للعرض بلا فحص",
+        "تُرمى دون تسجيل أو اتباع السياسة"
+      ],
+      "explanation": "العزل والتوثيق يمنعان إعادة طرح السلعة المعيبة بالخطأ.",
+      "relevance": "core",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "mihaniFull"
+      ],
+      "publishedSource": {
+        "sourceId": "mihaniFull",
+        "locator": "مراجعة المحاولة، السؤال 8 (ترتيب متغير)",
+        "scope": "profession",
+        "answerVerified": true,
+        "format": "إعادة صياغة؛ الخيارات والشرح من إعدادنا."
+      }
+    },
+    {
+      "id": 349,
+      "category": "عرض المنتجات ووحدات العرض",
+      "question": "عندما يتحدث المنسق عن واجهة السلعة (Facing)، ماذا يقصد؟",
+      "answer": "وجه العبوة المعروض أمام المتسوق",
+      "options": [
+        "وجه العبوة المعروض أمام المتسوق",
+        "الرقم السري للمورد",
+        "المساحة خلف الرف",
+        "تكلفة النقل"
+      ],
+      "explanation": "المواجهة هي الجزء المعروض للعميل من المنتج.",
+      "relevance": "core",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "mihaniFull"
+      ],
+      "publishedSource": {
+        "sourceId": "mihaniFull",
+        "locator": "مراجعة المحاولة، السؤال 12 (ترتيب متغير)",
+        "scope": "profession",
+        "answerVerified": true,
+        "format": "إعادة صياغة؛ الخيارات والشرح من إعدادنا."
+      }
+    },
+    {
+      "id": 350,
+      "category": "المخزون والتدوير والصلاحية",
+      "question": "لاحظ المنسق أن مكان أحد الأصناف أصبح فارغاً. ما أول فحص يجريه؟",
+      "answer": "يتأكد من الرصيد المتاح لإعادة التزويد",
+      "options": [
+        "يتأكد من الرصيد المتاح لإعادة التزويد",
+        "يعلن إيقاف بيع الصنف نهائياً",
+        "يزيل بطاقة السعر دائماً",
+        "يملأ الموقع بأي صنف عشوائي"
+      ],
+      "explanation": "تحقق من مخزون المتجر ثم نفذ إعادة التعبئة حسب الخطة.",
+      "relevance": "core",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "mihaniFull"
+      ],
+      "publishedSource": {
+        "sourceId": "mihaniFull",
+        "locator": "مراجعة المحاولة، السؤال 24 (ترتيب متغير)",
+        "scope": "profession",
+        "answerVerified": true,
+        "format": "إعادة صياغة؛ الخيارات والشرح من إعدادنا."
+      }
+    },
+    {
+      "id": 351,
+      "category": "التقارير والتنفيذ والمتابعة",
+      "question": "بعد نقل صنف إلى موقع عرض جديد، ما البيانات التي ينبغي مطابقتها؟",
+      "answer": "موضع الصنف وتسعيره وتعريفه في السجل",
+      "options": [
+        "موضع الصنف وتسعيره وتعريفه في السجل",
+        "اسم عامل النظافة فقط",
+        "سعر صنف آخر",
+        "عدد طاولات المكتب"
+      ],
+      "explanation": "مطابقة المعلومات والمكان تقلل أخطاء الجرد والتسعير.",
+      "relevance": "core",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "mihaniFull"
+      ],
+      "publishedSource": {
+        "sourceId": "mihaniFull",
+        "locator": "مراجعة المحاولة، السؤال 37 (ترتيب متغير)",
+        "scope": "profession",
+        "answerVerified": true,
+        "format": "إعادة صياغة؛ الخيارات والشرح من إعدادنا."
+      }
+    },
+    {
+      "id": 352,
+      "category": "عرض المنتجات ووحدات العرض",
+      "question": "كيف يسمى العرض الموجود عند نهاية مجموعة الرفوف باتجاه ممر التسوق؟",
+      "answer": "End cap (وحدة عرض طرفية)",
+      "options": [
+        "End cap (وحدة عرض طرفية)",
+        "رف جداري خلفي",
+        "عربة تسوق",
+        "حامل ملابس متنقل"
+      ],
+      "explanation": "يستفيد العرض الطرفي من موقعه البارز أمام المتسوقين.",
+      "relevance": "core",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "sudanTrial"
+      ],
+      "publishedSource": {
+        "sourceId": "sudanTrial",
+        "locator": "التجربة المجانية – سؤال 2 (ترتيب متغير)، تحقق من نتيجة المحاولة",
+        "scope": "profession",
+        "answerVerified": true,
+        "format": "إعادة صياغة؛ الخيارات والشرح من إعدادنا."
+      }
+    },
+    {
+      "id": 353,
+      "category": "مبادئ العرض البصري",
+      "question": "في واجهة عرض، وُضع المنتج الرئيسي وحده في مكان بارز لكي تجذبه العين أولاً. ماذا يمثل؟",
+      "answer": "نقطة التركيز (Focal point)",
+      "options": [
+        "نقطة التركيز (Focal point)",
+        "مخزون احتياطي",
+        "فاصل تسعير",
+        "رصيد الجرد"
+      ],
+      "explanation": "نقطة التركيز هي العنصر الذي صُمم العرض لجذب النظر إليه أولاً.",
+      "relevance": "core",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "sudanTrial"
+      ],
+      "publishedSource": {
+        "sourceId": "sudanTrial",
+        "locator": "التجربة المجانية – سؤال 5 (ترتيب متغير)، مفتاح الإجابة الظاهر",
+        "scope": "profession",
+        "answerVerified": true,
+        "format": "إعادة صياغة؛ الخيارات والشرح من إعدادنا."
+      }
+    },
+    {
+      "id": 354,
+      "category": "مبادئ العرض البصري",
+      "question": "عُرضت قطع بلون واحد بجانب بعضها ثم مجموعة بلون آخر. ما اسم الأسلوب؟",
+      "answer": "التجميع اللوني (Colour blocking)",
+      "options": [
+        "التجميع اللوني (Colour blocking)",
+        "تدوير الصلاحية",
+        "التسعير المتدرج",
+        "ترتيب أبجدي"
+      ],
+      "explanation": "يستعمل اللون لتنظيم العرض وإظهار المجموعات بوضوح.",
+      "relevance": "core",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "sudanTrial"
+      ],
+      "publishedSource": {
+        "sourceId": "sudanTrial",
+        "locator": "التجربة المجانية – سؤال 6 (ترتيب متغير)، تحقق من نتيجة المحاولة",
+        "scope": "profession",
+        "answerVerified": true,
+        "format": "إعادة صياغة؛ الخيارات والشرح من إعدادنا."
+      }
+    },
+    {
+      "id": 355,
+      "category": "عرض المنتجات ووحدات العرض",
+      "question": "لأي عمل تُستخدم حاوية عرض مفتوحة (Dump bin) في صالة المتجر؟",
+      "answer": "عرض سلع مختارة ضمن ترويج",
+      "options": [
+        "عرض سلع مختارة ضمن ترويج",
+        "تجميع التالف للبيع",
+        "تخزين مستندات الشحن",
+        "فرز المخلفات"
+      ],
+      "explanation": "تتيح للمتسوق التقاط السلع الترويجية المناسبة للعرض الحر.",
+      "relevance": "core",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "sudanTrial"
+      ],
+      "publishedSource": {
+        "sourceId": "sudanTrial",
+        "locator": "التجربة المجانية – سؤال 7 (ترتيب متغير)، تحقق من نتيجة المحاولة",
+        "scope": "profession",
+        "answerVerified": true,
+        "format": "إعادة صياغة؛ الخيارات والشرح من إعدادنا."
+      }
     }
   ],
   "sources": {
@@ -7934,6 +8246,31 @@
       "title": "PSSCIVE – Retail Trainee Associate، الصف الحادي عشر",
       "kind": "international_training",
       "url": "https://www.psscive.ac.in/storage/uploads/textbooks/pdf/english/retail-trainee-associate-english-class-11.pdf#page=75"
+    },
+    "sudanTrial": {
+      "title": "منصة اعتماد – التجربة المجانية لمنسق منتجات 524201",
+      "kind": "public_training",
+      "url": "https://sudanexam.com/?p=524201&src=exam-524201"
+    },
+    "vskillsMerch": {
+      "title": "Vskills – Merchandiser Sample Questions (تدريب عام باللغة الإنجليزية)",
+      "kind": "public_training",
+      "url": "https://www.vskills.in/certification/merchandiser-sample-questions"
+    },
+    "fmcgInterview": {
+      "title": "FMCG Merchandiser – أسئلة مقابلة وظيفية وإجابات نموذجية",
+      "kind": "public_training",
+      "url": "https://screeninginterviews.com/interview-questions/fmcg-merchandiser"
+    },
+    "mihaniBot": {
+      "title": "بوت مِهني على تيليجرام (رابط من المنصة)",
+      "kind": "public_training",
+      "url": "https://t.me/MihaniTrainingBot"
+    },
+    "sudanBot": {
+      "title": "بوت اعتماد على تيليجرام – المهنة 524201",
+      "kind": "public_training",
+      "url": "https://t.me/exam933301_bot?start=p524201"
     }
   },
   "review": {
@@ -7947,10 +8284,10 @@
     "collection": {
       "date": "2026-12-22",
       "authoredCount": 326,
-      "collectedCount": 17,
-      "professionCount": 9,
+      "collectedCount": 29,
+      "professionCount": 21,
       "generalCount": 8,
-      "method": "مختارات فقط من أسئلة منشورة ذات إجابات متاحة؛ إعادة صياغة وترجمة مع خيارات وشرح من إعدادنا، وروابط للمصادر الأصلية؛ غير رسمية وقد تتداخل مفاهيمها مع التدريب السابق."
+      "method": "مختارات من نماذج منشورة مع إجابات ظاهرة أو متحققة من نتيجة المحاولة؛ إعادة صياغة/ترجمة وخيارات وشرح من إعدادنا؛ غير رسمية وقد تتداخل مفاهيمها مع التدريب السابق."
     }
   },
   "publishedDirectory": [
@@ -7962,12 +8299,17 @@
     {
       "sourceId": "mihaniFull",
       "scope": "profession",
-      "note": "اختبار مجاني تفاعلي؛ 40 سؤالاً بحسب المنصة. لم تُستخرج الأسئلة غير الظاهرة."
+      "note": "تم فتح الاختبار المجاني وإكمال محاولة؛ 40 سؤالاً مع مراجعة الإجابات بعد التسليم. ترتيب الأسئلة قد يتغيّر. مختارات منه في موقعنا، والتدريب الكامل في المصدر."
     },
     {
       "sourceId": "sudanexam",
       "scope": "profession",
-      "note": "خمسة أمثلة محلولة ورابط لتجربة مجانية؛ مستقل وغير رسمي."
+      "note": "خمسة نماذج مع الشرح؛ البنك الكامل المعروض 524 سؤالاً مدفوعاً حسب التطبيق، إضافة إلى تجربة مجانية."
+    },
+    {
+      "sourceId": "sudanTrial",
+      "scope": "profession",
+      "note": "تمت تجربة 10 أسئلة بلا تسجيل؛ بعد التسليم تعرَض الأخطاء وإجاباتها. كما يعرض المصدر 10 علامات سلامة و10 أدوات مجاناً. قد يتغير ترتيب الأسئلة."
     },
     {
       "sourceId": "sudanpdf",
@@ -8013,6 +8355,26 @@
       "sourceId": "psscive",
       "scope": "general",
       "note": "تمارين في العرض المرئي ضمن منهج التجزئة."
+    },
+    {
+      "sourceId": "mihaniBot",
+      "scope": "profession",
+      "note": "رابط بوت منشور في صفحة المهنة؛ لم نتحقق من محتواه داخل تيليجرام."
+    },
+    {
+      "sourceId": "sudanBot",
+      "scope": "profession",
+      "note": "رابط بوت المهنة في نتيجة التجربة؛ لم نتحقق من محتواه داخل تيليجرام."
+    },
+    {
+      "sourceId": "vskillsMerch",
+      "scope": "general",
+      "note": "نماذج لشهادة Merchandiser، تشمل بعض الأسئلة عن الأزياء؛ ليست اختبار الفحص السعودي."
+    },
+    {
+      "sourceId": "fmcgInterview",
+      "scope": "general",
+      "note": "أسئلة مقابلات وظيفية لمنسقي المنتجات الاستهلاكية؛ ليست نموذج اختبار مهني سعودي."
     }
   ]
 }
