@@ -4,7 +4,7 @@
     "name": "منسق منتجات",
     "code": "524201"
   },
-  "notice": "تدريبات مستقلة لمهنة منسق منتجات (524201)، مصاغة ومراجعة بالاستناد إلى مراجع مهنية ونماذج منشورة؛ وليست أسئلة الاختبار الرسمي في عدن.",
+  "notice": "تدريب مستقل غير رسمي: أسئلة من إعدادنا + مختارات معاد صياغتها من تمارين منشورة بإجابات ظاهرة. لا توجد أسئلة رسمية مؤكدة لاختبار عدن.",
   "questions": [
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -23,7 +23,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -42,7 +43,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -61,7 +63,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -81,7 +84,8 @@
         "retail2025",
         "sadafco",
         "mihani"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -100,7 +104,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -119,7 +124,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مبادئ العرض البصري",
@@ -139,7 +145,8 @@
         "saSkills",
         "retail2025",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -158,7 +165,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -177,7 +185,8 @@
       "sourceIds": [
         "retail2025",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -196,7 +205,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -217,7 +227,8 @@
         "saSkills",
         "sadafco",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "خدمة العملاء وسلوك العمل",
@@ -237,7 +248,8 @@
         "sadafco",
         "mihani",
         "saSkills"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -256,7 +268,8 @@
       "sourceIds": [
         "retail2025",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "خدمة العملاء وسلوك العمل",
@@ -276,7 +289,8 @@
         "sadafco",
         "mihani",
         "saSkills"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -295,7 +309,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "التقارير والتنفيذ والمتابعة",
@@ -314,7 +329,8 @@
       "sourceIds": [
         "sadafco",
         "mihani"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "الأسعار والترويج والمبيعات",
@@ -334,7 +350,8 @@
         "commerce",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "التقارير والتنفيذ والمتابعة",
@@ -353,7 +370,8 @@
       "sourceIds": [
         "sadafco",
         "mihani"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -373,7 +391,8 @@
         "retail2025",
         "sadafco",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "قراءة المخططات والأشكال",
@@ -432,7 +451,8 @@
       "sourceIds": [
         "retail2025",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -451,7 +471,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -471,7 +492,8 @@
         "retail2025",
         "sadafco",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -490,7 +512,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -510,7 +533,8 @@
         "retail2025",
         "sadafco",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -530,7 +554,8 @@
         "retail2025",
         "sadafco",
         "mihani"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -550,7 +575,8 @@
         "retail2025",
         "sadafco",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -570,7 +596,8 @@
         "retail2025",
         "sadafco",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مبادئ العرض البصري",
@@ -590,7 +617,8 @@
         "saSkills",
         "retail2025",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -609,7 +637,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -628,7 +657,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -647,7 +677,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "التقارير والتنفيذ والمتابعة",
@@ -667,7 +698,8 @@
         "sadafco",
         "mihani",
         "gs1"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -686,7 +718,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -705,7 +738,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -724,7 +758,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "قراءة المخططات والأشكال",
@@ -767,7 +802,8 @@
         "retail2025",
         "sudanexam",
         "sudanpdf"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -786,7 +822,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -805,7 +842,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "خدمة العملاء وسلوك العمل",
@@ -825,7 +863,8 @@
         "sadafco",
         "mihani",
         "saSkills"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -844,7 +883,8 @@
       "sourceIds": [
         "retail2025",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -864,7 +904,8 @@
         "retail2025",
         "sadafco",
         "mihani"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -883,7 +924,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -902,7 +944,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -921,7 +964,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مبادئ العرض البصري",
@@ -941,7 +985,8 @@
         "saSkills",
         "retail2025",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "الأسعار والترويج والمبيعات",
@@ -961,7 +1006,8 @@
         "commerce",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -980,7 +1026,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مبادئ العرض البصري",
@@ -1000,7 +1047,8 @@
         "saSkills",
         "retail2025",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1019,7 +1067,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مبادئ العرض البصري",
@@ -1040,7 +1089,8 @@
         "retail2025",
         "sudanexam",
         "sudanpdf"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -1059,7 +1109,8 @@
       "sourceIds": [
         "retail2025",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "التقارير والتنفيذ والمتابعة",
@@ -1078,7 +1129,8 @@
       "sourceIds": [
         "sadafco",
         "mihani"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -1097,7 +1149,8 @@
       "sourceIds": [
         "retail2025",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -1118,7 +1171,8 @@
         "saSkills",
         "sadafco",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "الأسعار والترويج والمبيعات",
@@ -1138,7 +1192,8 @@
         "commerce",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -1157,7 +1212,8 @@
       "sourceIds": [
         "retail2025",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1176,7 +1232,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "الأسعار والترويج والمبيعات",
@@ -1198,7 +1255,8 @@
         "sadafco",
         "sudanexam",
         "sudanpdf"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -1218,7 +1276,8 @@
         "retail2025",
         "sadafco",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1237,7 +1296,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -1257,7 +1317,8 @@
         "retail2025",
         "sadafco",
         "mihani"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "الأسعار والترويج والمبيعات",
@@ -1277,7 +1338,8 @@
         "commerce",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "الأسعار والترويج والمبيعات",
@@ -1297,7 +1359,8 @@
         "commerce",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "التقارير والتنفيذ والمتابعة",
@@ -1316,7 +1379,8 @@
       "sourceIds": [
         "sadafco",
         "mihani"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "خدمة العملاء وسلوك العمل",
@@ -1336,7 +1400,8 @@
         "sadafco",
         "mihani",
         "saSkills"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "خدمة العملاء وسلوك العمل",
@@ -1356,7 +1421,8 @@
         "sadafco",
         "mihani",
         "saSkills"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1375,7 +1441,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "التقارير والتنفيذ والمتابعة",
@@ -1394,7 +1461,8 @@
       "sourceIds": [
         "sadafco",
         "mihani"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1413,7 +1481,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1432,7 +1501,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1451,7 +1521,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1470,7 +1541,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1489,7 +1561,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1508,7 +1581,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1527,7 +1601,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -1548,7 +1623,8 @@
         "saSkills",
         "sadafco",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "قراءة المخططات والأشكال",
@@ -1609,7 +1685,8 @@
       "sourceIds": [
         "retail2025",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -1630,7 +1707,8 @@
         "saSkills",
         "sadafco",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1649,7 +1727,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1668,7 +1747,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1687,7 +1767,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1706,7 +1787,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -1725,7 +1807,8 @@
       "sourceIds": [
         "retail2025",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -1744,7 +1827,8 @@
       "sourceIds": [
         "retail2025",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -1763,7 +1847,8 @@
       "sourceIds": [
         "retail2025",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1782,7 +1867,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "التقارير والتنفيذ والمتابعة",
@@ -1801,7 +1887,8 @@
       "sourceIds": [
         "sadafco",
         "mihani"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -1821,7 +1908,8 @@
         "retail2025",
         "sadafco",
         "mihani"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "التقارير والتنفيذ والمتابعة",
@@ -1840,7 +1928,8 @@
       "sourceIds": [
         "sadafco",
         "mihani"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1859,7 +1948,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1878,7 +1968,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1897,7 +1988,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -1918,7 +2010,8 @@
         "saSkills",
         "sadafco",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مبادئ العرض البصري",
@@ -1938,7 +2031,8 @@
         "saSkills",
         "retail2025",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1957,7 +2051,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1976,7 +2071,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1995,7 +2091,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2014,7 +2111,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2033,7 +2131,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "الأسعار والترويج والمبيعات",
@@ -2053,7 +2152,8 @@
         "commerce",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -2072,7 +2172,8 @@
       "sourceIds": [
         "retail2025",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -2092,7 +2193,8 @@
         "retail2025",
         "sadafco",
         "mihani"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2111,7 +2213,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "الأسعار والترويج والمبيعات",
@@ -2131,7 +2234,8 @@
         "commerce",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2150,7 +2254,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -2171,7 +2276,8 @@
         "saSkills",
         "sadafco",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2190,7 +2296,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "قراءة المخططات والأشكال",
@@ -2229,7 +2336,8 @@
       "sourceIds": [
         "retail2025",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2248,7 +2356,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "خدمة العملاء وسلوك العمل",
@@ -2268,7 +2377,8 @@
         "sadafco",
         "mihani",
         "saSkills"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "خدمة العملاء وسلوك العمل",
@@ -2288,7 +2398,8 @@
         "sadafco",
         "mihani",
         "saSkills"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2307,7 +2418,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "قراءة المخططات والأشكال",
@@ -2351,7 +2463,8 @@
         "retail2025",
         "sudanexam",
         "gs1"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -2371,7 +2484,8 @@
         "retail2025",
         "sadafco",
         "mihani"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2390,7 +2504,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2409,7 +2524,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -2429,7 +2545,8 @@
         "retail2025",
         "sadafco",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -2449,7 +2566,8 @@
         "retail2025",
         "sadafco",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2468,7 +2586,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2487,7 +2606,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "قراءة المخططات والأشكال",
@@ -2528,7 +2648,8 @@
       "sourceIds": [
         "retail2025",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2547,7 +2668,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -2567,7 +2689,8 @@
         "retail2025",
         "sadafco",
         "mihani"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "الأسعار والترويج والمبيعات",
@@ -2587,7 +2710,8 @@
         "commerce",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -2607,7 +2731,8 @@
         "retail2025",
         "sadafco",
         "mihani"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2626,7 +2751,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "خدمة العملاء وسلوك العمل",
@@ -2646,7 +2772,8 @@
         "sadafco",
         "mihani",
         "saSkills"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2665,7 +2792,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2684,7 +2812,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2703,7 +2832,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -2723,7 +2853,8 @@
         "retail2025",
         "sadafco",
         "mihani"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2742,7 +2873,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -2762,7 +2894,8 @@
         "retail2025",
         "sadafco",
         "mihani"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2781,7 +2914,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2800,7 +2934,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2819,7 +2954,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2838,7 +2974,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مبادئ العرض البصري",
@@ -2858,7 +2995,8 @@
         "saSkills",
         "retail2025",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "قراءة المخططات والأشكال",
@@ -2902,7 +3040,8 @@
         "retail2025",
         "sudanexam",
         "sudanpdf"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2921,7 +3060,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2940,7 +3080,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مبادئ العرض البصري",
@@ -2960,7 +3101,8 @@
         "saSkills",
         "retail2025",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "خدمة العملاء وسلوك العمل",
@@ -2980,7 +3122,8 @@
         "sadafco",
         "mihani",
         "saSkills"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -2999,7 +3142,8 @@
       "sourceIds": [
         "retail2025",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -3019,7 +3163,8 @@
         "retail2025",
         "sadafco",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3038,7 +3183,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "الأسعار والترويج والمبيعات",
@@ -3058,7 +3204,8 @@
         "commerce",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3077,7 +3224,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -3096,7 +3244,8 @@
       "sourceIds": [
         "retail2025",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "خدمة العملاء وسلوك العمل",
@@ -3116,7 +3265,8 @@
         "sadafco",
         "mihani",
         "saSkills"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3135,7 +3285,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مبادئ العرض البصري",
@@ -3155,7 +3306,8 @@
         "saSkills",
         "retail2025",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3174,7 +3326,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3193,7 +3346,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -3212,7 +3366,8 @@
       "sourceIds": [
         "retail2025",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -3232,7 +3387,8 @@
         "retail2025",
         "sadafco",
         "mihani"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "قراءة المخططات والأشكال",
@@ -3271,7 +3427,8 @@
       "sourceIds": [
         "retail2025",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3290,7 +3447,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3309,7 +3467,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3328,7 +3487,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3347,7 +3507,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3366,7 +3527,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3385,7 +3547,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "قراءة المخططات والأشكال",
@@ -3432,7 +3595,8 @@
         "retail2025",
         "sudanexam",
         "sudanpdf"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3451,7 +3615,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3470,7 +3635,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3489,7 +3655,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -3511,7 +3678,8 @@
         "sadafco",
         "sudanexam",
         "sudanpdf"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مبادئ العرض البصري",
@@ -3531,7 +3699,8 @@
         "saSkills",
         "retail2025",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -3551,7 +3720,8 @@
         "retail2025",
         "sadafco",
         "mihani"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3570,7 +3740,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "قراءة المخططات والأشكال",
@@ -3607,7 +3778,8 @@
       "sourceIds": [
         "retail2025",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -3628,7 +3800,8 @@
         "saSkills",
         "sadafco",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3647,7 +3820,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3666,7 +3840,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3685,7 +3860,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3704,7 +3880,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -3726,7 +3903,8 @@
         "sadafco",
         "sudanexam",
         "sudanpdf"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3745,7 +3923,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -3765,7 +3944,8 @@
         "retail2025",
         "sadafco",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -3786,7 +3966,8 @@
         "saSkills",
         "sadafco",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3805,7 +3986,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -3825,7 +4007,8 @@
         "retail2025",
         "sadafco",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -3846,7 +4029,8 @@
         "saSkills",
         "sadafco",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3865,7 +4049,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3884,7 +4069,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3903,7 +4089,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3922,7 +4109,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -3941,7 +4129,8 @@
       "sourceIds": [
         "retail2025",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -3962,7 +4151,8 @@
         "sadafco",
         "food",
         "gs1"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3981,7 +4171,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -4001,7 +4192,8 @@
         "retail2025",
         "sadafco",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -4020,7 +4212,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "قراءة المخططات والأشكال",
@@ -4056,7 +4249,8 @@
       "sourceIds": [
         "retail2025",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -4075,7 +4269,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "الأسعار والترويج والمبيعات",
@@ -4095,7 +4290,8 @@
         "commerce",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -4117,7 +4313,8 @@
         "sadafco",
         "sudanexam",
         "sudanpdf"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -4137,7 +4334,8 @@
         "retail2025",
         "sadafco",
         "mihani"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -4158,7 +4356,8 @@
         "saSkills",
         "sadafco",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -4177,7 +4376,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مبادئ العرض البصري",
@@ -4198,7 +4398,8 @@
         "retail2025",
         "sudanexam",
         "sudanpdf"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -4217,7 +4418,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "خدمة العملاء وسلوك العمل",
@@ -4237,7 +4439,8 @@
         "sadafco",
         "mihani",
         "saSkills"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -4256,7 +4459,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -4275,7 +4479,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -4294,7 +4499,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "قراءة المخططات والأشكال",
@@ -4332,7 +4538,8 @@
       "sourceIds": [
         "retail2025",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -4352,7 +4559,8 @@
         "retail2025",
         "sadafco",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -4371,7 +4579,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -4390,7 +4599,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -4411,7 +4621,8 @@
         "saSkills",
         "sadafco",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مبادئ العرض البصري",
@@ -4431,7 +4642,8 @@
         "saSkills",
         "retail2025",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -4450,7 +4662,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -4469,7 +4682,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "الأسعار والترويج والمبيعات",
@@ -4489,7 +4703,8 @@
         "commerce",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مبادئ العرض البصري",
@@ -4510,7 +4725,8 @@
         "retail2025",
         "sudanexam",
         "sudanpdf"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -4530,7 +4746,8 @@
         "retail2025",
         "sadafco",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -4550,7 +4767,8 @@
         "retail2025",
         "sadafco",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -4569,7 +4787,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -4590,7 +4809,8 @@
         "sadafco",
         "mihani",
         "gs1"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -4609,7 +4829,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "الأسعار والترويج والمبيعات",
@@ -4629,7 +4850,8 @@
         "commerce",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -4649,7 +4871,8 @@
         "retail2025",
         "sadafco",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -4668,7 +4891,8 @@
       "sourceIds": [
         "retail2025",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "الأسعار والترويج والمبيعات",
@@ -4688,7 +4912,8 @@
         "commerce",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -4707,7 +4932,8 @@
       "sourceIds": [
         "retail2025",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -4726,7 +4952,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مبادئ العرض البصري",
@@ -4746,7 +4973,8 @@
         "saSkills",
         "retail2025",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -4765,7 +4993,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -4785,7 +5014,8 @@
         "retail2025",
         "sadafco",
         "mihani"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -4805,7 +5035,8 @@
         "retail2025",
         "sadafco",
         "mihani"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -4824,7 +5055,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -4845,7 +5077,8 @@
         "saSkills",
         "sadafco",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -4866,7 +5099,8 @@
         "saSkills",
         "sadafco",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "التقارير والتنفيذ والمتابعة",
@@ -4885,7 +5119,8 @@
       "sourceIds": [
         "sadafco",
         "mihani"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "خدمة العملاء وسلوك العمل",
@@ -4905,7 +5140,8 @@
         "sadafco",
         "mihani",
         "saSkills"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -4924,7 +5160,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -4943,7 +5180,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -4962,7 +5200,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -4983,7 +5222,8 @@
         "saSkills",
         "sadafco",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -5005,7 +5245,8 @@
         "sadafco",
         "sudanexam",
         "sudanpdf"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -5024,7 +5265,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -5043,7 +5285,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -5064,7 +5307,8 @@
         "saSkills",
         "sadafco",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -5083,7 +5327,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -5104,7 +5349,8 @@
         "saSkills",
         "sadafco",
         "sudanexam"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -5123,7 +5369,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -5142,7 +5389,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -5161,7 +5409,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -5180,7 +5429,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "التقارير والتنفيذ والمتابعة",
@@ -5199,7 +5449,8 @@
       "sourceIds": [
         "sadafco",
         "mihani"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -5218,7 +5469,8 @@
       "sourceIds": [
         "numeracy",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -5238,7 +5490,8 @@
         "retail2025",
         "sadafco",
         "mihani"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -5260,7 +5513,8 @@
         "food",
         "mihani",
         "gs1"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 255,
@@ -5280,7 +5534,8 @@
         "retail2025",
         "saSkills",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 256,
@@ -5300,7 +5555,8 @@
         "retail2025",
         "saSkills",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 257,
@@ -5320,7 +5576,8 @@
         "retail2025",
         "saSkills",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 258,
@@ -5340,7 +5597,8 @@
         "retail2025",
         "saSkills",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 259,
@@ -5360,7 +5618,8 @@
         "retail2025",
         "saSkills",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 260,
@@ -5380,7 +5639,8 @@
         "retail2025",
         "saSkills",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 261,
@@ -5400,7 +5660,8 @@
         "retail2025",
         "saSkills",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 262,
@@ -5420,7 +5681,8 @@
         "retail2025",
         "saSkills",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 263,
@@ -5440,7 +5702,8 @@
         "retail2025",
         "saSkills",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 264,
@@ -5460,7 +5723,8 @@
         "retail2025",
         "saSkills",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 265,
@@ -5479,7 +5743,8 @@
       "sourceIds": [
         "retail2025",
         "saSkills"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 266,
@@ -5498,7 +5763,8 @@
       "sourceIds": [
         "retail2025",
         "saSkills"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 267,
@@ -5517,7 +5783,8 @@
       "sourceIds": [
         "retail2025",
         "saSkills"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 268,
@@ -5536,7 +5803,8 @@
       "sourceIds": [
         "retail2025",
         "saSkills"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 269,
@@ -5555,7 +5823,8 @@
       "sourceIds": [
         "retail2025",
         "saSkills"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 270,
@@ -5574,7 +5843,8 @@
       "sourceIds": [
         "retail2025",
         "saSkills"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 271,
@@ -5594,7 +5864,8 @@
         "sadafco",
         "retail2025",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 272,
@@ -5614,7 +5885,8 @@
         "sadafco",
         "retail2025",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 273,
@@ -5634,7 +5906,8 @@
         "sadafco",
         "retail2025",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 274,
@@ -5654,7 +5927,8 @@
         "sadafco",
         "retail2025",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 275,
@@ -5674,7 +5948,8 @@
         "sadafco",
         "retail2025",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 276,
@@ -5694,7 +5969,8 @@
         "sadafco",
         "retail2025",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 277,
@@ -5714,7 +5990,8 @@
         "sadafco",
         "retail2025",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 278,
@@ -5734,7 +6011,8 @@
         "sadafco",
         "retail2025",
         "food"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 279,
@@ -5754,7 +6032,8 @@
         "commerce",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 280,
@@ -5774,7 +6053,8 @@
         "commerce",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 281,
@@ -5794,7 +6074,8 @@
         "commerce",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 282,
@@ -5814,7 +6095,8 @@
         "commerce",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 283,
@@ -5834,7 +6116,8 @@
         "commerce",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 284,
@@ -5854,7 +6137,8 @@
         "commerce",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 285,
@@ -5874,7 +6158,8 @@
         "commerce",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 286,
@@ -5894,7 +6179,8 @@
         "commerce",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 287,
@@ -5914,7 +6200,8 @@
         "commerce",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 288,
@@ -5934,7 +6221,8 @@
         "commerce",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 289,
@@ -5954,7 +6242,8 @@
         "sadafco",
         "mihani",
         "gs1"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 290,
@@ -5974,7 +6263,8 @@
         "sadafco",
         "mihani",
         "gs1"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 291,
@@ -5994,7 +6284,8 @@
         "sadafco",
         "mihani",
         "gs1"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 292,
@@ -6014,7 +6305,8 @@
         "sadafco",
         "mihani",
         "gs1"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 293,
@@ -6034,7 +6326,8 @@
         "sadafco",
         "mihani",
         "gs1"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 294,
@@ -6054,7 +6347,8 @@
         "sadafco",
         "mihani",
         "gs1"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 295,
@@ -6074,7 +6368,8 @@
         "sadafco",
         "mihani",
         "gs1"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 296,
@@ -6094,7 +6389,8 @@
         "sadafco",
         "mihani",
         "gs1"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 297,
@@ -6114,7 +6410,8 @@
         "sadafco",
         "mihani",
         "gs1"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 298,
@@ -6134,7 +6431,8 @@
         "sadafco",
         "mihani",
         "gs1"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 299,
@@ -6154,7 +6452,8 @@
         "food",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 300,
@@ -6174,7 +6473,8 @@
         "food",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 301,
@@ -6194,7 +6494,8 @@
         "food",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 302,
@@ -6214,7 +6515,8 @@
         "food",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 303,
@@ -6234,7 +6536,8 @@
         "food",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 304,
@@ -6254,7 +6557,8 @@
         "food",
         "retail2025",
         "sadafco"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 305,
@@ -6274,7 +6578,8 @@
         "mihani",
         "sadafco",
         "saSkills"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 306,
@@ -6294,7 +6599,8 @@
         "mihani",
         "sadafco",
         "saSkills"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 307,
@@ -6314,7 +6620,8 @@
         "mihani",
         "sadafco",
         "saSkills"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 308,
@@ -6334,7 +6641,8 @@
         "mihani",
         "sadafco",
         "saSkills"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 309,
@@ -6354,7 +6662,8 @@
         "sadafco",
         "mihani",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 310,
@@ -6374,7 +6683,8 @@
         "sadafco",
         "mihani",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 311,
@@ -6394,7 +6704,8 @@
         "sadafco",
         "mihani",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 312,
@@ -6414,7 +6725,8 @@
         "sadafco",
         "mihani",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 313,
@@ -6434,7 +6746,8 @@
         "sadafco",
         "mihani",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 314,
@@ -6454,7 +6767,8 @@
         "sadafco",
         "mihani",
         "retail2025"
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 315,
@@ -6513,7 +6827,8 @@
             4
           ]
         }
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 316,
@@ -6580,7 +6895,8 @@
           ],
           "groups": []
         }
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 317,
@@ -6620,7 +6936,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 318,
@@ -6660,7 +6977,8 @@
             3
           ]
         }
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 319,
@@ -6706,7 +7024,8 @@
             "SKU 827"
           ]
         }
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 320,
@@ -6757,7 +7076,8 @@
           ],
           "groups": []
         }
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 321,
@@ -6802,7 +7122,8 @@
           ],
           "groups": []
         }
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 322,
@@ -6859,7 +7180,8 @@
             4
           ]
         }
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 323,
@@ -6899,7 +7221,8 @@
             "بعد: 14 ريالاً"
           ]
         }
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 324,
@@ -6950,7 +7273,8 @@
           ],
           "groups": []
         }
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 325,
@@ -7009,7 +7333,8 @@
             5
           ]
         }
-      ]
+      ],
+      "origin": "authored"
     },
     {
       "id": 326,
@@ -7053,7 +7378,450 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "authored"
+    },
+    {
+      "id": 327,
+      "category": "خدمة العملاء وسلوك العمل",
+      "question": "ما الخطر المترتب على وصف سلعة بمعلومة لم تتحقق منها؟",
+      "answer": "قد يختار المشتري سلعة بناءً على معلومة خاطئة",
+      "options": [
+        "قد يختار المشتري سلعة بناءً على معلومة خاطئة",
+        "تتغير سعة الرف",
+        "يتوقف الجرد تلقائياً",
+        "تزداد الكمية المتوفرة"
+      ],
+      "explanation": "تحقق من وصف المورد أو الملصق قبل توضيح مواصفات المنتج.",
+      "relevance": "core",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "mihani"
+      ],
+      "publishedSource": {
+        "sourceId": "mihani",
+        "locator": "السؤال 1",
+        "scope": "profession",
+        "answerVerified": true,
+        "format": "إعادة صياغة أو ترجمة؛ الخيارات والشرح من إعدادنا."
+      }
+    },
+    {
+      "id": 328,
+      "category": "التقارير والتنفيذ والمتابعة",
+      "question": "لماذا يُخصص للصنف رمز تعريفي؟",
+      "answer": "لتحديد هويته وتتبعه في السجلات",
+      "options": [
+        "لتحديد هويته وتتبعه في السجلات",
+        "لتحديد عدد الموظفين",
+        "لإخفاء سعر البيع",
+        "لاختيار لون الرف"
+      ],
+      "explanation": "يعين الرمز الصنف المطلوب عند التحقق من البيانات والجرد.",
+      "relevance": "core",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "mihani"
+      ],
+      "publishedSource": {
+        "sourceId": "mihani",
+        "locator": "السؤال 2",
+        "scope": "profession",
+        "answerVerified": true,
+        "format": "إعادة صياغة أو ترجمة؛ الخيارات والشرح من إعدادنا."
+      }
+    },
+    {
+      "id": 329,
+      "category": "التقارير والتنفيذ والمتابعة",
+      "question": "لاحظت اختلاف معرّف إحدى السلع عن بياناتها. كيف تتصرف؟",
+      "answer": "راجع المطابقة وعالجها حسب إجراءات العمل",
+      "options": [
+        "راجع المطابقة وعالجها حسب إجراءات العمل",
+        "اطبع رمز صنف آخر",
+        "اترك الخطأ للزيارة المقبلة",
+        "امسح البيانات دون مراجعة"
+      ],
+      "explanation": "التحقق قبل التصحيح يمنع تسجيل صنف أو سعر غير صحيح.",
+      "relevance": "core",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "mihani"
+      ],
+      "publishedSource": {
+        "sourceId": "mihani",
+        "locator": "السؤال 3",
+        "scope": "profession",
+        "answerVerified": true,
+        "format": "إعادة صياغة أو ترجمة؛ الخيارات والشرح من إعدادنا."
+      }
+    },
+    {
+      "id": 330,
+      "category": "عرض المنتجات ووحدات العرض",
+      "question": "أي تجهيز عرض يمكن التسوق من جانبيه وسط صالة البيع؟",
+      "answer": "جندولا (Gondola)",
+      "options": [
+        "جندولا (Gondola)",
+        "رف مثبت بالحائط",
+        "ستاند صغير للطاولة",
+        "صندوق تخزين مغلق"
+      ],
+      "explanation": "الجندولا رفوف قائمة بذاتها ويمكن أن تخدم ممرين.",
+      "relevance": "core",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "sudanpdf"
+      ],
+      "publishedSource": {
+        "sourceId": "sudanpdf",
+        "locator": "س1؛ مفتاح الإجابات ص4",
+        "scope": "profession",
+        "answerVerified": true,
+        "format": "إعادة صياغة أو ترجمة؛ الخيارات والشرح من إعدادنا."
+      }
+    },
+    {
+      "id": 331,
+      "category": "الأسعار والترويج والمبيعات",
+      "question": "متى تستبدل بطاقة السعر الترويجي ببطاقة السعر المعتاد؟",
+      "answer": "عند انتهاء فترة العرض المعتمدة",
+      "options": [
+        "عند انتهاء فترة العرض المعتمدة",
+        "عند بداية العرض",
+        "بعد كل عملية بيع",
+        "في موعد الجرد السنوي"
+      ],
+      "explanation": "راقب تاريخ انتهاء الترويج وحدّث السعر وفق النظام.",
+      "relevance": "core",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "sudanpdf"
+      ],
+      "publishedSource": {
+        "sourceId": "sudanpdf",
+        "locator": "س2؛ مفتاح الإجابات ص4",
+        "scope": "profession",
+        "answerVerified": true,
+        "format": "إعادة صياغة أو ترجمة؛ الخيارات والشرح من إعدادنا."
+      }
+    },
+    {
+      "id": 332,
+      "category": "مبادئ العرض البصري",
+      "question": "ما فائدة توزيع الأصناف في أعمدة ممتدة بين مستويات الرف؟",
+      "answer": "يستطيع المتسوق رؤية كل صنف على مستوى العين",
+      "options": [
+        "يستطيع المتسوق رؤية كل صنف على مستوى العين",
+        "يلزم إخفاء الصنف الأصغر",
+        "تصبح كل الأصناف في رف واحد",
+        "لا يحتاج المتجر إلى مخطط"
+      ],
+      "explanation": "عندما يمتد كل عمود عبر مستويات عدة يظهر جزء منه عند ارتفاع مناسب للرؤية.",
+      "relevance": "core",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "sudanpdf"
+      ],
+      "publishedSource": {
+        "sourceId": "sudanpdf",
+        "locator": "س4؛ مفتاح الإجابات ص4",
+        "scope": "profession",
+        "answerVerified": true,
+        "format": "إعادة صياغة أو ترجمة؛ الخيارات والشرح من إعدادنا."
+      }
+    },
+    {
+      "id": 333,
+      "category": "عرض المنتجات ووحدات العرض",
+      "question": "أي ترتيب يناسب عرض المناشف المطوية؟",
+      "answer": "تجميع الألوان وتوحيد الطي ومحاذاة الحواف",
+      "options": [
+        "تجميع الألوان وتوحيد الطي ومحاذاة الحواف",
+        "طيها بأحجام مختلفة",
+        "وضعها مائلة عشوائياً",
+        "خلطها بلا تنظيم"
+      ],
+      "explanation": "تناسق الطي يجعل العرض منظماً ويساعد على المقارنة.",
+      "relevance": "core",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "sudanpdf"
+      ],
+      "publishedSource": {
+        "sourceId": "sudanpdf",
+        "locator": "س8؛ مفتاح الإجابات ص4",
+        "scope": "profession",
+        "answerVerified": true,
+        "format": "إعادة صياغة أو ترجمة؛ الخيارات والشرح من إعدادنا."
+      }
+    },
+    {
+      "id": 334,
+      "category": "عرض المنتجات ووحدات العرض",
+      "question": "ما اسم البطاقة الترويجية التي تبرز من حافة رف البيع؟",
+      "answer": "Shelf talker (لافتة بارزة)",
+      "options": [
+        "Shelf talker (لافتة بارزة)",
+        "حامل أرضي",
+        "فاصل أصناف",
+        "ملصق خلفي"
+      ],
+      "explanation": "وظيفتها جذب انتباه المتسوق إلى عرض محدد.",
+      "relevance": "core",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "sudanpdf"
+      ],
+      "publishedSource": {
+        "sourceId": "sudanpdf",
+        "locator": "س9؛ مفتاح الإجابات ص4",
+        "scope": "profession",
+        "answerVerified": true,
+        "format": "إعادة صياغة أو ترجمة؛ الخيارات والشرح من إعدادنا."
+      }
+    },
+    {
+      "id": 335,
+      "category": "مبادئ العرض البصري",
+      "question": "بعد ترتيب واجهة الزجاج، ما زاوية المراجعة الأكثر تمثيلاً لرؤية المارة؟",
+      "answer": "من خارج المحل أمام الواجهة",
+      "options": [
+        "من خارج المحل أمام الواجهة",
+        "من المخزن",
+        "من خلف القطع المعروضة",
+        "من عند صندوق الدفع"
+      ],
+      "explanation": "راجع العرض من مسار الجمهور للتأكد من الوضوح.",
+      "relevance": "core",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "sudanpdf"
+      ],
+      "publishedSource": {
+        "sourceId": "sudanpdf",
+        "locator": "س10؛ مفتاح الإجابات ص4",
+        "scope": "profession",
+        "answerVerified": true,
+        "format": "إعادة صياغة أو ترجمة؛ الخيارات والشرح من إعدادنا."
+      }
+    },
+    {
+      "id": 336,
+      "category": "مبادئ العرض البصري",
+      "question": "كيف ينظر مقرر التجزئة إلى الإنفاق المدروس على تحسين العرض؟",
+      "answer": "استثمار في نشاط المتجر",
+      "options": [
+        "استثمار في نشاط المتجر",
+        "فاقد حتمي بلا فائدة",
+        "تكلفة جرد فقط",
+        "بديل عن خدمة العملاء"
+      ],
+      "explanation": "تحسين العرض يمكن أن يدعم تجربة الشراء والمبيعات.",
+      "relevance": "supplementary",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "cbse"
+      ],
+      "publishedSource": {
+        "sourceId": "cbse",
+        "locator": "Session 3، تمرين A، س1، ص52–53",
+        "scope": "general",
+        "answerVerified": true,
+        "format": "إعادة صياغة أو ترجمة؛ الخيارات والشرح من إعدادنا."
+      }
+    },
+    {
+      "id": 337,
+      "category": "مبادئ العرض البصري",
+      "question": "أين يُستخدم العرض المرئي عادةً؟",
+      "answer": "المتاجر والمعارض التجارية",
+      "options": [
+        "المتاجر والمعارض التجارية",
+        "المخازن المغلقة فقط",
+        "مكاتب المحاسبة فقط",
+        "مواقف السيارات فقط"
+      ],
+      "explanation": "يُستخدم العرض المرئي حيث يتفاعل الجمهور مع المنتجات.",
+      "relevance": "supplementary",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "cbse"
+      ],
+      "publishedSource": {
+        "sourceId": "cbse",
+        "locator": "Session 3، تمرين A، س3، ص53",
+        "scope": "general",
+        "answerVerified": true,
+        "format": "إعادة صياغة أو ترجمة؛ الخيارات والشرح من إعدادنا."
+      }
+    },
+    {
+      "id": 338,
+      "category": "قراءة المخططات والأشكال",
+      "question": "ما الأداة المستخدمة لتحديد مواقع السلع بحسب الحجم والفئة ونحوها؟",
+      "answer": "مخطط العرض (Planogram)",
+      "options": [
+        "مخطط العرض (Planogram)",
+        "كشف الرواتب",
+        "إيصال التوريد",
+        "سجل الحضور"
+      ],
+      "explanation": "المخطط يحدد ترتيب المنتجات ويُسهل تطبيقه عبر الفروع.",
+      "relevance": "supplementary",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "cbse"
+      ],
+      "publishedSource": {
+        "sourceId": "cbse",
+        "locator": "Session 3، تمرين A، س5، ص53",
+        "scope": "general",
+        "answerVerified": true,
+        "format": "إعادة صياغة أو ترجمة؛ الخيارات والشرح من إعدادنا."
+      }
+    },
+    {
+      "id": 339,
+      "category": "السلامة والصحة وجودة المنتج",
+      "question": "أثناء الجولة لاحظت مصباحاً يومض داخل المخزن، ما الإجراء المناسب؟",
+      "answer": "إبلاغ المشرف عن العطل",
+      "options": [
+        "إبلاغ المشرف عن العطل",
+        "التسلق على رف لفكه",
+        "تغطية المصباح بكرتون",
+        "تركه دون إبلاغ"
+      ],
+      "explanation": "أبلغ فريق الصيانة ولا تحاول إصلاح معدات كهربائية دون تأهيل.",
+      "relevance": "supplementary",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "quizletRetail"
+      ],
+      "publishedSource": {
+        "sourceId": "quizletRetail",
+        "locator": "بطاقة Store walkthrough – light fixture",
+        "scope": "general",
+        "answerVerified": true,
+        "format": "إعادة صياغة أو ترجمة؛ الخيارات والشرح من إعدادنا."
+      }
+    },
+    {
+      "id": 340,
+      "category": "السلامة والصحة وجودة المنتج",
+      "question": "وجدت مشروباً منسكباً في ممر التسوق. ماذا تفعل فوراً لتقليل خطر الانزلاق؟",
+      "answer": "نبّه المتسوقين بعلامة تحذير واحمِ المنطقة",
+      "options": [
+        "نبّه المتسوقين بعلامة تحذير واحمِ المنطقة",
+        "أبعد العلامات من الممر",
+        "أكمل الزيارة دون توقف",
+        "ضع عبوات العرض فوق السائل"
+      ],
+      "explanation": "تأمين المنطقة أولاً ثم يُنظف الانسكاب وفق الإجراء.",
+      "relevance": "supplementary",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "quizletRetail"
+      ],
+      "publishedSource": {
+        "sourceId": "quizletRetail",
+        "locator": "بطاقة Store walkthrough – spilled soda",
+        "scope": "general",
+        "answerVerified": true,
+        "format": "إعادة صياغة أو ترجمة؛ الخيارات والشرح من إعدادنا."
+      }
+    },
+    {
+      "id": 341,
+      "category": "الأسعار والترويج والمبيعات",
+      "question": "ما المجموعة التي تمثل عناصر المزيج التسويقي الأربعة التقليدية؟",
+      "answer": "المنتج والسعر والمكان والترويج",
+      "options": [
+        "المنتج والسعر والمكان والترويج",
+        "الوزن والباركود والحجم واللون",
+        "الجرد والتعبئة والشحن والاستلام",
+        "الرف والإضاءة والأرضية والواجهة"
+      ],
+      "explanation": "هذه العناصر تشكل إطاراً عاماً للتسويق.",
+      "relevance": "supplementary",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "quizletRetail"
+      ],
+      "publishedSource": {
+        "sourceId": "quizletRetail",
+        "locator": "بطاقة Marketing mix",
+        "scope": "general",
+        "answerVerified": true,
+        "format": "إعادة صياغة أو ترجمة؛ الخيارات والشرح من إعدادنا."
+      }
+    },
+    {
+      "id": 342,
+      "category": "مبادئ العرض البصري",
+      "question": "أي لون يصفه تمرين العرض المرئي بأنه حيوي ومنشّط؟",
+      "answer": "الأحمر",
+      "options": [
+        "الأحمر",
+        "الرمادي",
+        "البيج",
+        "الأبيض"
+      ],
+      "explanation": "الأحمر قد يلفت النظر، ويعتمد استخدامه على طبيعة العرض.",
+      "relevance": "supplementary",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "lpu"
+      ],
+      "publishedSource": {
+        "sourceId": "lpu",
+        "locator": "الوحدة 5، Self Assessment س18، مفتاح ص117",
+        "scope": "general",
+        "answerVerified": true,
+        "format": "إعادة صياغة أو ترجمة؛ الخيارات والشرح من إعدادنا."
+      }
+    },
+    {
+      "id": 343,
+      "category": "مبادئ العرض البصري",
+      "question": "ما فائدة استخدام نص داكن فوق خلفية فاتحة على بطاقة عرض؟",
+      "answer": "تحسين ظهور النص وسهولة قراءته",
+      "options": [
+        "تحسين ظهور النص وسهولة قراءته",
+        "رفع وزن المنتج",
+        "تغيير رمز الصنف",
+        "زيادة عدد الواجهات"
+      ],
+      "explanation": "التباين الجيد يسهل قراءة معلومات السعر والمنتج.",
+      "relevance": "supplementary",
+      "origin": "collected",
+      "sourceType": "published_question_adapted",
+      "sourceIds": [
+        "lpu"
+      ],
+      "publishedSource": {
+        "sourceId": "lpu",
+        "locator": "الوحدة 5، Self Assessment س19، مفتاح ص117",
+        "scope": "general",
+        "answerVerified": true,
+        "format": "إعادة صياغة أو ترجمة؛ الخيارات والشرح من إعدادنا."
+      }
     }
   ],
   "sources": {
@@ -7121,6 +7889,51 @@
       "title": "GS1 – باركود تعريف الصنف التجاري",
       "kind": "industry_standard",
       "url": "https://support.gs1.org/support/solutions/articles/43000734137-what-is-the-gs1-barcode-commonly-used-for-trade-item-identification-"
+    },
+    "mihaniFull": {
+      "title": "مِهني – الاختبار الشامل (40 سؤالاً معلناً)",
+      "kind": "public_training",
+      "url": "https://mihani-training.netlify.app/exam.html?profession=product_merchandiser"
+    },
+    "cbse": {
+      "title": "CBSE – Dynamics of Retailing، الصف العاشر",
+      "kind": "international_training",
+      "url": "https://www.cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Retail/X/Dynamics%20of%20Retailing%20-%20X.pdf"
+    },
+    "lpu": {
+      "title": "Lovely Professional University – Visual Merchandising",
+      "kind": "international_training",
+      "url": "https://ebooks.lpude.in/management/mba/term_4/DMGT552_VISUAL_MERCHANDISING.pdf"
+    },
+    "quizletRetail": {
+      "title": "Quizlet – Retail and Marketing: Visual Merchandising, Planograms, and Promotional Strategies",
+      "kind": "public_training",
+      "url": "https://quizlet.com/1170877645/retail-and-marketing-visual-merchandising-planograms-and-promotional-strategies-flash-cards/"
+    },
+    "study": {
+      "title": "Study.com – Visual Merchandising in Retail",
+      "kind": "public_training",
+      "url": "https://study.com/academy/practice/quiz-worksheet-visual-merchandising-in-retail.html"
+    },
+    "study2": {
+      "title": "Study.com – Importance of Visual Merchandising in Retail",
+      "kind": "public_training",
+      "url": "https://study.com/academy/practice/quiz-worksheet-importance-of-visual-merchandising-in-retail.html"
+    },
+    "coding": {
+      "title": "CodingMarble – Product Display and Store Service",
+      "kind": "public_training",
+      "url": "https://learn.codingmarble.com/learn/business-studies/visual-merchandising/"
+    },
+    "dublin": {
+      "title": "City of Dublin ETB – Working in Retail، تدريب الصفحة 139",
+      "kind": "international_training",
+      "url": "https://adulteducationcityofdublinetb.ie/wp-content/uploads/2025/02/Workbook-1.pdf#page=141"
+    },
+    "psscive": {
+      "title": "PSSCIVE – Retail Trainee Associate، الصف الحادي عشر",
+      "kind": "international_training",
+      "url": "https://www.psscive.ac.in/storage/uploads/textbooks/pdf/english/retail-trainee-associate-english-class-11.pdf#page=75"
     }
   },
   "review": {
@@ -7130,6 +7943,76 @@
     "additionalCount": 72,
     "mathChecked": 120,
     "officialExamVerified": false,
-    "method": "تدقيق المحاور المهنية، فحص التمارين الحسابية مستقلاً، تصنيف المهارات الأساسية والمساندة، وتوثيق مرجع لكل سؤال. جميع الأسئلة أصلية أو معاد صياغتها وليست نقلاً حرفياً."
-  }
+    "method": "تدقيق المحاور المهنية، فحص التمارين الحسابية مستقلاً، تصنيف المهارات الأساسية والمساندة، وتوثيق مرجع لكل سؤال. جميع الأسئلة أصلية أو معاد صياغتها وليست نقلاً حرفياً.",
+    "collection": {
+      "date": "2026-12-22",
+      "authoredCount": 326,
+      "collectedCount": 17,
+      "professionCount": 9,
+      "generalCount": 8,
+      "method": "مختارات فقط من أسئلة منشورة ذات إجابات متاحة؛ إعادة صياغة وترجمة مع خيارات وشرح من إعدادنا، وروابط للمصادر الأصلية؛ غير رسمية وقد تتداخل مفاهيمها مع التدريب السابق."
+    }
+  },
+  "publishedDirectory": [
+    {
+      "sourceId": "mihani",
+      "scope": "profession",
+      "note": "ثلاثة نماذج ظاهرة مع الحل؛ الاختبار الكامل في الرابط التالي."
+    },
+    {
+      "sourceId": "mihaniFull",
+      "scope": "profession",
+      "note": "اختبار مجاني تفاعلي؛ 40 سؤالاً بحسب المنصة. لم تُستخرج الأسئلة غير الظاهرة."
+    },
+    {
+      "sourceId": "sudanexam",
+      "scope": "profession",
+      "note": "خمسة أمثلة محلولة ورابط لتجربة مجانية؛ مستقل وغير رسمي."
+    },
+    {
+      "sourceId": "sudanpdf",
+      "scope": "profession",
+      "note": "ملف 10 أمثلة مع الحلول والأشكال الأصلية؛ منه مختارات فقط هنا."
+    },
+    {
+      "sourceId": "cbse",
+      "scope": "general",
+      "note": "كتاب مهني، تمارين العرض البصري ص 52–54."
+    },
+    {
+      "sourceId": "lpu",
+      "scope": "general",
+      "note": "كتاب العرض البصري، الوحدة الخامسة وتمارينها ومفتاح الإجابات ص 117."
+    },
+    {
+      "sourceId": "quizletRetail",
+      "scope": "general",
+      "note": "بطاقات تدريب عامة، إجابات منشورة؛ ليست مرجعاً رسمياً سعودياً."
+    },
+    {
+      "sourceId": "study",
+      "scope": "general",
+      "note": "اختبار تفاعلي؛ الحلول تظهر بعد الإجابة في المصدر."
+    },
+    {
+      "sourceId": "study2",
+      "scope": "general",
+      "note": "اختبار إضافي عن أهداف العرض البصري."
+    },
+    {
+      "sourceId": "coding",
+      "scope": "general",
+      "note": "درس وتمارين تفاعلية في عرض السلع."
+    },
+    {
+      "sourceId": "dublin",
+      "scope": "general",
+      "note": "تمارين مهنية عامة مفتوحة؛ لم تُضف كإجابات موثقة من مفتاح منشور."
+    },
+    {
+      "sourceId": "psscive",
+      "scope": "general",
+      "note": "تمارين في العرض المرئي ضمن منهج التجزئة."
+    }
+  ]
 }
