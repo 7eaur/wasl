@@ -4,7 +4,7 @@
     "name": "منسق منتجات",
     "code": "524201"
   },
-  "notice": "أسئلة تدريبية غير رسمية، وليست أسئلة الاختبار الفعلي في مركز عدن.",
+  "notice": "تدريبات مستقلة لمهنة منسق منتجات (524201)، مصاغة ومراجعة بالاستناد إلى مراجع مهنية ونماذج منشورة؛ وليست أسئلة الاختبار الرسمي في عدن.",
   "questions": [
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -17,7 +17,13 @@
         "40 ريال"
       ],
       "explanation": "الإجمالي = سعر الوحدة × العدد = 40 × 2.",
-      "id": 1
+      "id": 1,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -30,7 +36,13 @@
         "25 %"
       ],
       "explanation": "النسبة = (السعر القديم − الجديد) ÷ القديم × 100.",
-      "id": 2
+      "id": 2,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -43,7 +55,13 @@
         "54 قطعة"
       ],
       "explanation": "الفرق = 54 − 50.",
-      "id": 3
+      "id": 3,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -56,7 +74,14 @@
         "تسد المسار المتبقي"
       ],
       "explanation": "العرض الناجح لا يعيق الوصول أو الإخلاء.",
-      "id": 4
+      "id": 4,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "mihani"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -69,7 +94,13 @@
         "20 قطعة"
       ],
       "explanation": "الاحتياج هو الكمية المستهدفة ناقص الموجود: 12 − 8.",
-      "id": 5
+      "id": 5,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -82,7 +113,13 @@
         "40 %"
       ],
       "explanation": "النسبة = (السعر القديم − الجديد) ÷ القديم × 100.",
-      "id": 6
+      "id": 6,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "مبادئ العرض البصري",
@@ -95,7 +132,14 @@
         "إغلاق الممر بالهرم"
       ],
       "explanation": "الجاذبية لا تبرر خطر السقوط.",
-      "id": 7
+      "id": 7,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "saSkills",
+        "retail2025",
+        "sudanexam"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -108,7 +152,13 @@
         "45 %"
       ],
       "explanation": "النسبة = (السعر القديم − الجديد) ÷ القديم × 100.",
-      "id": 8
+      "id": 8,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -121,7 +171,13 @@
         "بأي مادة قرب الطعام"
       ],
       "explanation": "النظافة المنتظمة تحافظ على العرض والسلامة.",
-      "id": 9
+      "id": 9,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "food"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -134,7 +190,13 @@
         "21 وحدة"
       ],
       "explanation": "مجموع الصفوف من 1 إلى 7 = 7 × 8 ÷ 2.",
-      "id": 10
+      "id": 10,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -147,7 +209,15 @@
         "أمام مخرج الطوارئ"
       ],
       "explanation": "انخفاض مركز الثقل يسهم في الاستقرار والسلامة.",
-      "id": 11
+      "id": 11,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco",
+        "sudanexam"
+      ]
     },
     {
       "category": "خدمة العملاء وسلوك العمل",
@@ -160,7 +230,14 @@
         "قائمة أسعار غير محدثة"
       ],
       "explanation": "التسليم يضمن استمرارية العمل.",
-      "id": 12
+      "id": 12,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "saSkills"
+      ]
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -173,7 +250,13 @@
         "إخفاء الضرر بملصق"
       ],
       "explanation": "الرف غير المستقر قد ينهار.",
-      "id": 13
+      "id": 13,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "food"
+      ]
     },
     {
       "category": "خدمة العملاء وسلوك العمل",
@@ -186,7 +269,14 @@
         "تخفي الملصق"
       ],
       "explanation": "لا يجوز اختلاق معلومات المنتج.",
-      "id": 14
+      "id": 14,
+      "relevance": "core",
+      "sourceType": "published_topic_reviewed",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "saSkills"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -199,7 +289,13 @@
         "100 ريال"
       ],
       "explanation": "مبلغ الخصم = 140 × 30 ÷ 100.",
-      "id": 15
+      "id": 15,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "التقارير والتنفيذ والمتابعة",
@@ -212,7 +308,13 @@
         "تغيير قيمة التلف"
       ],
       "explanation": "التوثيق يساعد في المراجعة.",
-      "id": 16
+      "id": 16,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "sadafco",
+        "mihani"
+      ]
     },
     {
       "category": "الأسعار والترويج والمبيعات",
@@ -225,7 +327,14 @@
         "تغطية السعر القديم دون التحقق"
       ],
       "explanation": "التزامن يمنع تضارب المعلومات.",
-      "id": 17
+      "id": 17,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "commerce",
+        "retail2025",
+        "sadafco"
+      ]
     },
     {
       "category": "التقارير والتنفيذ والمتابعة",
@@ -238,7 +347,13 @@
         "إخفاء الأخطاء"
       ],
       "explanation": "المراجعة تكشف الانحرافات.",
-      "id": 18
+      "id": 18,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "sadafco",
+        "mihani"
+      ]
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -251,7 +366,14 @@
         "كلاهما وزن المنتج"
       ],
       "explanation": "الجرد يقارن الواقع بالنظام.",
-      "id": 19
+      "id": 19,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "food"
+      ]
     },
     {
       "category": "قراءة المخططات والأشكال",
@@ -304,6 +426,12 @@
           "type": "note",
           "text": "الخطوط المتقطعة تفصل مساحات الأصناف."
         }
+      ],
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sudanexam"
       ]
     },
     {
@@ -317,7 +445,13 @@
         "125 ريال"
       ],
       "explanation": "مبلغ الخصم = 180 × 35 ÷ 100.",
-      "id": 21
+      "id": 21,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -330,7 +464,14 @@
         "وضعه في المقدمة"
       ],
       "explanation": "المنتج المنتهي لا يعود إلى العرض.",
-      "id": 22
+      "id": 22,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "food"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -343,7 +484,13 @@
         "240 ريال"
       ],
       "explanation": "الإجمالي = سعر الوحدة × العدد = 80 × 4.",
-      "id": 23
+      "id": 23,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -356,7 +503,14 @@
         "سلع توضع أسفل الرف فقط"
       ],
       "explanation": "المبيعات البطيئة قد تتطلب مراجعة العرض والتوريد.",
-      "id": 24
+      "id": 24,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "food"
+      ]
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -369,7 +523,14 @@
         "إبقاء كل الكمية في الممر"
       ],
       "explanation": "التجهيز المبكر المتوافق مع الخطة يدعم الحملة.",
-      "id": 25
+      "id": 25,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "mihani"
+      ]
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -382,7 +543,14 @@
         "تغير لون العبوة"
       ],
       "explanation": "النفاد يتطلب متابعة التوفر والتعبئة.",
-      "id": 26
+      "id": 26,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "food"
+      ]
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -395,7 +563,14 @@
         "شراء وحدات شخصية لتغطيته"
       ],
       "explanation": "التحقق يمنع الأخطاء ويكشف سبب الفرق.",
-      "id": 27
+      "id": 27,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "food"
+      ]
     },
     {
       "category": "مبادئ العرض البصري",
@@ -408,7 +583,14 @@
         "حذف العروض"
       ],
       "explanation": "التكرار يربط عناصر العرض.",
-      "id": 28
+      "id": 28,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "saSkills",
+        "retail2025",
+        "sudanexam"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -421,7 +603,13 @@
         "98 قطعة"
       ],
       "explanation": "الفرق = 98 − 90.",
-      "id": 29
+      "id": 29,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -434,7 +622,13 @@
         "10 واجهة"
       ],
       "explanation": "عدد الواجهات = 3 × 5 = 15.",
-      "id": 30
+      "id": 30,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -447,7 +641,13 @@
         "600 ريال"
       ],
       "explanation": "الإجمالي = سعر الوحدة × العدد = 120 × 6.",
-      "id": 31
+      "id": 31,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "التقارير والتنفيذ والمتابعة",
@@ -460,7 +660,14 @@
         "عدد أرفف المتجر"
       ],
       "explanation": "المعرف يميز الصنف أو متغيره.",
-      "id": 32
+      "id": 32,
+      "relevance": "core",
+      "sourceType": "published_topic_reviewed",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "gs1"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -473,7 +680,13 @@
         "40 ريال"
       ],
       "explanation": "مبلغ الخصم = 60 × 10 ÷ 100.",
-      "id": 33
+      "id": 33,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -486,7 +699,13 @@
         "9 قطعة"
       ],
       "explanation": "العدد = الصفوف × الواجهات × (الوحدة الأمامية + الخلفية): 3 × 2 × 3.",
-      "id": 34
+      "id": 34,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -499,7 +718,13 @@
         "36 قطعة"
       ],
       "explanation": "العدد = الصفوف × الواجهات × (الوحدة الأمامية + الخلفية): 6 × 5 × 6.",
-      "id": 35
+      "id": 35,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "قراءة المخططات والأشكال",
@@ -535,6 +760,13 @@
             }
           ]
         }
+      ],
+      "relevance": "core",
+      "sourceType": "published_topic_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sudanexam",
+        "sudanpdf"
       ]
     },
     {
@@ -548,7 +780,13 @@
         "43 صنف"
       ],
       "explanation": "عدد النواقص = 50 − 41.",
-      "id": 37
+      "id": 37,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -561,7 +799,13 @@
         "109 قطعة"
       ],
       "explanation": "الفرق = 109 − 100.",
-      "id": 38
+      "id": 38,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "خدمة العملاء وسلوك العمل",
@@ -574,7 +818,14 @@
         "تمنح المورد مساحة منافسه"
       ],
       "explanation": "تعارض المصالح يضر عدالة العمل.",
-      "id": 39
+      "id": 39,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "saSkills"
+      ]
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -587,7 +838,13 @@
         "تمسح العلامات وتعيد العرض"
       ],
       "explanation": "المكافحة تحتاج إجراءات مختصة وآمنة.",
-      "id": 40
+      "id": 40,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "food"
+      ]
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -600,7 +857,14 @@
         "تقدم له عينة لإثبات الأمان"
       ],
       "explanation": "لا تخمّن بشأن الحساسية.",
-      "id": 41
+      "id": 41,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "mihani"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -613,7 +877,13 @@
         "90 ريال"
       ],
       "explanation": "الخصم = 120 × 30 ÷ 100، والسعر النهائي = 120 − 36.",
-      "id": 42
+      "id": 42,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -626,7 +896,13 @@
         "35 %"
       ],
       "explanation": "النسبة = (السعر القديم − الجديد) ÷ القديم × 100.",
-      "id": 43
+      "id": 43,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -639,7 +915,13 @@
         "12 واجهة"
       ],
       "explanation": "عدد الواجهات = 3 × 6 = 18.",
-      "id": 44
+      "id": 44,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "مبادئ العرض البصري",
@@ -652,7 +934,14 @@
         "حذف السعر"
       ],
       "explanation": "المعلومة المختصرة الدقيقة أكثر فائدة.",
-      "id": 45
+      "id": 45,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "saSkills",
+        "retail2025",
+        "sudanexam"
+      ]
     },
     {
       "category": "الأسعار والترويج والمبيعات",
@@ -665,7 +954,14 @@
         "المخزون الوارد أولاً"
       ],
       "explanation": "المطابقة تمنع الخلط بين الأصناف.",
-      "id": 46
+      "id": 46,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "commerce",
+        "retail2025",
+        "sadafco"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -678,7 +974,13 @@
         "23 صنف"
       ],
       "explanation": "عدد النواقص = 25 − 21.",
-      "id": 47
+      "id": 47,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "مبادئ العرض البصري",
@@ -691,7 +993,14 @@
         "السعر القديم"
       ],
       "explanation": "الهوية وخطة العرض توجه الاختيارات.",
-      "id": 48
+      "id": 48,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "saSkills",
+        "retail2025",
+        "sudanexam"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -704,7 +1013,13 @@
         "18 قطعة"
       ],
       "explanation": "الاحتياج هو الكمية المستهدفة ناقص الموجود: 11 − 7.",
-      "id": 49
+      "id": 49,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "مبادئ العرض البصري",
@@ -717,7 +1032,15 @@
         "طي القطع فوق أرضية مبللة"
       ],
       "explanation": "الطي المتسق يدعم العرض ويحفظ المنتج.",
-      "id": 50
+      "id": 50,
+      "relevance": "core",
+      "sourceType": "published_topic_reviewed",
+      "sourceIds": [
+        "saSkills",
+        "retail2025",
+        "sudanexam",
+        "sudanpdf"
+      ]
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -730,7 +1053,13 @@
         "تتجاهل القراءة"
       ],
       "explanation": "سلامة سلسلة التبريد تحتاج تحققاً لا تخميناً.",
-      "id": 51
+      "id": 51,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "food"
+      ]
     },
     {
       "category": "التقارير والتنفيذ والمتابعة",
@@ -743,7 +1072,13 @@
         "توقف العمل دون إبلاغ"
       ],
       "explanation": "الإجراء البديل يحافظ على دقة التسجيل.",
-      "id": 52
+      "id": 52,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "sadafco",
+        "mihani"
+      ]
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -756,7 +1091,13 @@
         "تعيدها للرف بعد ضغطها"
       ],
       "explanation": "الانتفاخ غير المعتاد علامة محتملة على فساد أو تلف.",
-      "id": 53
+      "id": 53,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "food"
+      ]
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -769,7 +1110,15 @@
         "لتقليل كمية المخزون"
       ],
       "explanation": "اتجاه العبوة جزء من العرض المرئي.",
-      "id": 54
+      "id": 54,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco",
+        "sudanexam"
+      ]
     },
     {
       "category": "الأسعار والترويج والمبيعات",
@@ -782,7 +1131,14 @@
         "إجبار العميل على الدفع"
       ],
       "explanation": "الاقتراح يجب أن يكون ملائماً وشفافاً.",
-      "id": 55
+      "id": 55,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "commerce",
+        "retail2025",
+        "sadafco"
+      ]
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -795,7 +1151,13 @@
         "لتغيير الصلاحية"
       ],
       "explanation": "حد الحمولة شرط سلامة.",
-      "id": 56
+      "id": 56,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "food"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -808,7 +1170,13 @@
         "170 قطعة"
       ],
       "explanation": "الزيادة = 90 − 80.",
-      "id": 57
+      "id": 57,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "الأسعار والترويج والمبيعات",
@@ -821,7 +1189,16 @@
         "بعد شهر مهما كانت مدتها"
       ],
       "explanation": "إبقاء إعلان منته قد يضلل العميل.",
-      "id": 58
+      "id": 58,
+      "relevance": "core",
+      "sourceType": "published_topic_reviewed",
+      "sourceIds": [
+        "commerce",
+        "retail2025",
+        "sadafco",
+        "sudanexam",
+        "sudanpdf"
+      ]
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -834,7 +1211,14 @@
         "لخلط المرتجعات مع السليم"
       ],
       "explanation": "الاستلام الدقيق يحافظ على سجل المخزون.",
-      "id": 59
+      "id": 59,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "food"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -847,7 +1231,13 @@
         "40 قطعة"
       ],
       "explanation": "عدد الصناديق × الوحدات في الصندوق = 4 × 9.",
-      "id": 60
+      "id": 60,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -860,7 +1250,14 @@
         "تغيير سعرها إلى رقم جديد"
       ],
       "explanation": "شكل العرض يجب أن يتيح قراءة بطاقة السعر.",
-      "id": 61
+      "id": 61,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "mihani"
+      ]
     },
     {
       "category": "الأسعار والترويج والمبيعات",
@@ -873,7 +1270,14 @@
         "تحديد صلاحية العبوات"
       ],
       "explanation": "المقارنة تساعد في التقييم لكن لا تثبت السببية وحدها.",
-      "id": 62
+      "id": 62,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "commerce",
+        "retail2025",
+        "sadafco"
+      ]
     },
     {
       "category": "الأسعار والترويج والمبيعات",
@@ -886,7 +1290,14 @@
         "لتغيير الوزن"
       ],
       "explanation": "معلومات الوحدة تسهل المقارنة.",
-      "id": 63
+      "id": 63,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "commerce",
+        "retail2025",
+        "sadafco"
+      ]
     },
     {
       "category": "التقارير والتنفيذ والمتابعة",
@@ -899,7 +1310,13 @@
         "تعدل التصميم دون إبلاغ"
       ],
       "explanation": "الحل يحتاج موافقة ويحافظ على السلامة.",
-      "id": 64
+      "id": 64,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "sadafco",
+        "mihani"
+      ]
     },
     {
       "category": "خدمة العملاء وسلوك العمل",
@@ -912,7 +1329,14 @@
         "منعه من المقارنة"
       ],
       "explanation": "المقارنة الموضوعية تساعد العميل.",
-      "id": 65
+      "id": 65,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "saSkills"
+      ]
     },
     {
       "category": "خدمة العملاء وسلوك العمل",
@@ -925,7 +1349,14 @@
         "تصور ملفات العملاء"
       ],
       "explanation": "حماية البيانات جزء من المهنية.",
-      "id": 66
+      "id": 66,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "saSkills"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -938,7 +1369,13 @@
         "135 قطعة"
       ],
       "explanation": "عدد الصناديق × الوحدات في الصندوق = 9 × 14.",
-      "id": 67
+      "id": 67,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "التقارير والتنفيذ والمتابعة",
@@ -951,7 +1388,13 @@
         "هما دائماً نفس الرقم"
       ],
       "explanation": "القياسان يصفان جوانب مختلفة من الأداء.",
-      "id": 68
+      "id": 68,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "sadafco",
+        "mihani"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -964,7 +1407,13 @@
         "210 قطعة"
       ],
       "explanation": "الزيادة = 110 − 100.",
-      "id": 69
+      "id": 69,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -977,7 +1426,13 @@
         "19 صنف"
       ],
       "explanation": "عدد النواقص = 20 − 17.",
-      "id": 70
+      "id": 70,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -990,7 +1445,13 @@
         "70 %"
       ],
       "explanation": "التوفر = عدد الأصناف المتاحة ÷ إجمالي المطلوبة × 100.",
-      "id": 71
+      "id": 71,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1003,7 +1464,13 @@
         "70 %"
       ],
       "explanation": "التوفر = عدد الأصناف المتاحة ÷ إجمالي المطلوبة × 100.",
-      "id": 72
+      "id": 72,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1016,7 +1483,13 @@
         "49 قطعة"
       ],
       "explanation": "العدد = الصفوف × الواجهات × (الوحدة الأمامية + الخلفية): 7 × 6 × 7.",
-      "id": 73
+      "id": 73,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1029,7 +1502,13 @@
         "160 ريال"
       ],
       "explanation": "الخصم = 200 × 40 ÷ 100، والسعر النهائي = 200 − 80.",
-      "id": 74
+      "id": 74,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1042,11 +1521,17 @@
         "76 قطعة"
       ],
       "explanation": "الفرق = 76 − 70.",
-      "id": 75
+      "id": 75,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
-      "question": "ما الهدف من Facing الأمامي بعد التسوق؟",
+      "question": "ما الهدف من سحب العبوات إلى مقدمة الرف بعد التسوق (Face-up)؟",
       "answer": "جلب المنتجات المتبقية إلى مقدمة الرف",
       "options": [
         "جلب المنتجات المتبقية إلى مقدمة الرف",
@@ -1055,7 +1540,15 @@
         "إزالة علامات الأسعار"
       ],
       "explanation": "يجعل الرف مرتباً ويسهّل الوصول دون تضليل الكميات.",
-      "id": 76
+      "id": 76,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco",
+        "sudanexam"
+      ]
     },
     {
       "category": "قراءة المخططات والأشكال",
@@ -1110,6 +1603,12 @@
           "type": "note",
           "text": "المستطيلات الفارغة تمثل أماكن غير معبأة."
         }
+      ],
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sudanexam"
       ]
     },
     {
@@ -1123,7 +1622,15 @@
         "بطاقة اسم الموظف"
       ],
       "explanation": "اللافتة تسهّل التنقل.",
-      "id": 78
+      "id": 78,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco",
+        "sudanexam"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1136,7 +1643,13 @@
         "28 قطعة"
       ],
       "explanation": "المتبقي = 32 − 13.",
-      "id": 79
+      "id": 79,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1149,7 +1662,13 @@
         "20 واجهة"
       ],
       "explanation": "عدد الواجهات = 3 × 10 = 30.",
-      "id": 80
+      "id": 80,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1162,7 +1681,13 @@
         "27 صنف"
       ],
       "explanation": "عدد النواقص = 30 − 25.",
-      "id": 81
+      "id": 81,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1175,7 +1700,13 @@
         "45 ريال"
       ],
       "explanation": "الخصم = 60 × 15 ÷ 100، والسعر النهائي = 60 − 9.",
-      "id": 82
+      "id": 82,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -1188,7 +1719,13 @@
         "الوقوف على الرف"
       ],
       "explanation": "معدات الوصول المناسبة تقلل السقوط.",
-      "id": 83
+      "id": 83,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "food"
+      ]
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -1201,7 +1738,13 @@
         "داخل ثلاجة الطعام"
       ],
       "explanation": "الفصل يقلل خطر التلوث الكيميائي.",
-      "id": 84
+      "id": 84,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "food"
+      ]
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -1214,7 +1757,13 @@
         "تزيل الغلاف وتعرضه"
       ],
       "explanation": "التلف قد يؤثر في جودة المنتج أو سلامته.",
-      "id": 85
+      "id": 85,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "food"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1227,7 +1776,13 @@
         "70 %"
       ],
       "explanation": "التوفر = عدد الأصناف المتاحة ÷ إجمالي المطلوبة × 100.",
-      "id": 86
+      "id": 86,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "التقارير والتنفيذ والمتابعة",
@@ -1240,7 +1795,13 @@
         "حذف الحاجة للتوثيق"
       ],
       "explanation": "القائمة تساعد على تذكر المهام الحرجة.",
-      "id": 87
+      "id": 87,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "sadafco",
+        "mihani"
+      ]
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -1253,7 +1814,14 @@
         "تخفيها عن الجميع"
       ],
       "explanation": "التوثيق والتسليم يمنعان عرض منتجات غير متحققة.",
-      "id": 88
+      "id": 88,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "mihani"
+      ]
     },
     {
       "category": "التقارير والتنفيذ والمتابعة",
@@ -1266,7 +1834,13 @@
         "سعر منافس غير متحقق"
       ],
       "explanation": "البيانات الدقيقة تساعد المسؤول على المعالجة.",
-      "id": 89
+      "id": 89,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "sadafco",
+        "mihani"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1279,7 +1853,13 @@
         "8 واجهة"
       ],
       "explanation": "عدد الواجهات = 3 × 4 = 12.",
-      "id": 90
+      "id": 90,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1292,7 +1872,13 @@
         "27 قطعة"
       ],
       "explanation": "عدد الصناديق × الوحدات في الصندوق = 3 × 8.",
-      "id": 91
+      "id": 91,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1305,7 +1891,13 @@
         "31 صنف"
       ],
       "explanation": "عدد النواقص = 35 − 29.",
-      "id": 92
+      "id": 92,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -1318,7 +1910,15 @@
         "داخل صندوق مغلق"
       ],
       "explanation": "الموقع المرئي يساعد العميل على ملاحظة المنتج.",
-      "id": 93
+      "id": 93,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco",
+        "sudanexam"
+      ]
     },
     {
       "category": "مبادئ العرض البصري",
@@ -1331,7 +1931,14 @@
         "الاستغناء عن التسعير"
       ],
       "explanation": "الفراغ جزء من تنظيم المشهد.",
-      "id": 94
+      "id": 94,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "saSkills",
+        "retail2025",
+        "sudanexam"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1344,7 +1951,13 @@
         "100 قطعة"
       ],
       "explanation": "العدد = الصفوف × الواجهات × (الوحدة الأمامية + الخلفية): 10 × 9 × 10.",
-      "id": 95
+      "id": 95,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1357,7 +1970,13 @@
         "42 قطعة"
       ],
       "explanation": "المتبقي = 48 − 19.",
-      "id": 96
+      "id": 96,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1370,7 +1989,13 @@
         "121 ريال"
       ],
       "explanation": "الخصم = 240 × 50 ÷ 100، والسعر النهائي = 240 − 120.",
-      "id": 97
+      "id": 97,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1383,7 +2008,13 @@
         "90 قطعة"
       ],
       "explanation": "الزيادة = 50 − 40.",
-      "id": 98
+      "id": 98,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1396,7 +2027,13 @@
         "400 ريال"
       ],
       "explanation": "الإجمالي = سعر الوحدة × العدد = 100 × 5.",
-      "id": 99
+      "id": 99,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "الأسعار والترويج والمبيعات",
@@ -1409,7 +2046,14 @@
         "ادعاء تخفيض على كل السلع بلا تحقق"
       ],
       "explanation": "الوضوح يحمي ثقة العميل.",
-      "id": 100
+      "id": 100,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "commerce",
+        "retail2025",
+        "sadafco"
+      ]
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -1422,7 +2066,13 @@
         "إخفاؤه بين المنتجات"
       ],
       "explanation": "الشظايا خطر إصابة وتلوث.",
-      "id": 101
+      "id": 101,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "food"
+      ]
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -1435,7 +2085,14 @@
         "استخدام الصورة الخاطئة"
       ],
       "explanation": "الصورة والمعلومات ينبغي أن تطابق العرض الحقيقي.",
-      "id": 102
+      "id": 102,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "mihani"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1448,7 +2105,13 @@
         "131 عبوة"
       ],
       "explanation": "نقسم 144 على 13 ونأخذ الجزء الصحيح فقط.",
-      "id": 103
+      "id": 103,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "الأسعار والترويج والمبيعات",
@@ -1461,7 +2124,14 @@
         "تسيء إليه"
       ],
       "explanation": "الخصومات تحتاج صلاحيات وسياسات واضحة.",
-      "id": 104
+      "id": 104,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "commerce",
+        "retail2025",
+        "sadafco"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1474,7 +2144,13 @@
         "81 قطعة"
       ],
       "explanation": "العدد = الصفوف × الواجهات × (الوحدة الأمامية + الخلفية): 9 × 8 × 9.",
-      "id": 105
+      "id": 105,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -1487,7 +2163,15 @@
         "سجل حضور"
       ],
       "explanation": "المخطط مرجع لتنفيذ عرض موحد.",
-      "id": 106
+      "id": 106,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco",
+        "sudanexam"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1500,7 +2184,13 @@
         "70 %"
       ],
       "explanation": "التوفر = عدد الأصناف المتاحة ÷ إجمالي المطلوبة × 100.",
-      "id": 107
+      "id": 107,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "قراءة المخططات والأشكال",
@@ -1533,6 +2223,12 @@
             "24 ريالاً للمجموعة"
           ]
         }
+      ],
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sudanexam"
       ]
     },
     {
@@ -1546,7 +2242,13 @@
         "125 ريال"
       ],
       "explanation": "الخصم = 160 × 35 ÷ 100، والسعر النهائي = 160 − 56.",
-      "id": 109
+      "id": 109,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "خدمة العملاء وسلوك العمل",
@@ -1559,7 +2261,14 @@
         "التقليل منه أمام العملاء"
       ],
       "explanation": "التعاون يرفع جودة العمل.",
-      "id": 110
+      "id": 110,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "saSkills"
+      ]
     },
     {
       "category": "خدمة العملاء وسلوك العمل",
@@ -1572,7 +2281,14 @@
         "تدفعه للشراء فوراً"
       ],
       "explanation": "فهم الحاجة أول خطوة للمساعدة.",
-      "id": 111
+      "id": 111,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "saSkills"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1585,7 +2301,13 @@
         "24 واجهة"
       ],
       "explanation": "عدد الواجهات = 3 × 12 = 36.",
-      "id": 112
+      "id": 112,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "قراءة المخططات والأشكال",
@@ -1622,6 +2344,13 @@
             "420"
           ]
         }
+      ],
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sudanexam",
+        "gs1"
       ]
     },
     {
@@ -1635,7 +2364,14 @@
         "تغيير سعره"
       ],
       "explanation": "قد يكون النقص على الرف فقط لا في المتجر كله.",
-      "id": 114
+      "id": 114,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "mihani"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1648,7 +2384,13 @@
         "84 قطعة"
       ],
       "explanation": "المتبقي = 96 − 37.",
-      "id": 115
+      "id": 115,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1661,7 +2403,13 @@
         "55 ريال"
       ],
       "explanation": "مبلغ الخصم = 80 × 15 ÷ 100.",
-      "id": 116
+      "id": 116,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -1674,7 +2422,14 @@
         "عندما تختفي الأسعار"
       ],
       "explanation": "البيع يغير حالة العرض باستمرار.",
-      "id": 117
+      "id": 117,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "food"
+      ]
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -1687,7 +2442,14 @@
         "العبوة الأكبر تخرج أولاً"
       ],
       "explanation": "هذه الطريقة تحد من بقاء المخزون القديم.",
-      "id": 118
+      "id": 118,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "food"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1700,7 +2462,13 @@
         "85 ريال"
       ],
       "explanation": "مبلغ الخصم = 120 × 25 ÷ 100.",
-      "id": 119
+      "id": 119,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1713,7 +2481,13 @@
         "20 %"
       ],
       "explanation": "النسبة = (السعر القديم − الجديد) ÷ القديم × 100.",
-      "id": 120
+      "id": 120,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "قراءة المخططات والأشكال",
@@ -1748,6 +2522,12 @@
           ],
           "groups": []
         }
+      ],
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sudanexam"
       ]
     },
     {
@@ -1761,7 +2541,13 @@
         "55 وحدة"
       ],
       "explanation": "مجموع الصفوف من 1 إلى 11 = 11 × 12 ÷ 2.",
-      "id": 122
+      "id": 122,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -1774,7 +2560,14 @@
         "إلغاء الصنف المختلف"
       ],
       "explanation": "قد يكون الخطأ في التنفيذ أو في نسخة المخطط.",
-      "id": 123
+      "id": 123,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "mihani"
+      ]
     },
     {
       "category": "الأسعار والترويج والمبيعات",
@@ -1787,7 +2580,14 @@
         "إلغاء الحملة من تلقاء نفسك"
       ],
       "explanation": "التوضيح يحافظ على اتساق العرض.",
-      "id": 124
+      "id": 124,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "commerce",
+        "retail2025",
+        "sadafco"
+      ]
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -1800,7 +2600,14 @@
         "تركها ما دامت لم تسقط"
       ],
       "explanation": "البروز غير الآمن قد يسبب سقوطها.",
-      "id": 125
+      "id": 125,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "mihani"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1813,7 +2620,13 @@
         "70 %"
       ],
       "explanation": "التوفر = عدد الأصناف المتاحة ÷ إجمالي المطلوبة × 100.",
-      "id": 126
+      "id": 126,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "خدمة العملاء وسلوك العمل",
@@ -1826,7 +2639,14 @@
         "تركه دون رد"
       ],
       "explanation": "البديل الشفاف يحافظ على الثقة.",
-      "id": 127
+      "id": 127,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "saSkills"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1839,7 +2659,13 @@
         "22 قطعة"
       ],
       "explanation": "الاحتياج هو الكمية المستهدفة ناقص الموجود: 13 − 9.",
-      "id": 128
+      "id": 128,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1852,7 +2678,13 @@
         "230 قطعة"
       ],
       "explanation": "الزيادة = 120 − 110.",
-      "id": 129
+      "id": 129,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1865,7 +2697,13 @@
         "170 قطعة"
       ],
       "explanation": "عدد الصناديق × الوحدات في الصندوق = 10 × 16.",
-      "id": 130
+      "id": 130,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -1878,7 +2716,14 @@
         "تخترع عرضاً مالياً"
       ],
       "explanation": "الحملة يجب أن تعكس التوفر الحقيقي.",
-      "id": 131
+      "id": 131,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "mihani"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1891,7 +2736,13 @@
         "14 قطعة"
       ],
       "explanation": "الاحتياج هو الكمية المستهدفة ناقص الموجود: 9 − 5.",
-      "id": 132
+      "id": 132,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -1904,7 +2755,14 @@
         "منح خصم من نفسك"
       ],
       "explanation": "الأقرب انتهاءً يوضع في موضع البيع أولاً عند تطبيق FEFO.",
-      "id": 133
+      "id": 133,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "mihani"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1917,7 +2775,13 @@
         "70 ريال"
       ],
       "explanation": "مبلغ الخصم = 100 × 20 ÷ 100.",
-      "id": 134
+      "id": 134,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1930,7 +2794,13 @@
         "75 عبوة"
       ],
       "explanation": "نقسم 84 على 9 ونأخذ الجزء الصحيح فقط.",
-      "id": 135
+      "id": 135,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1943,7 +2813,13 @@
         "10 قطعة"
       ],
       "explanation": "الاحتياج هو الكمية المستهدفة ناقص الموجود: 7 − 3.",
-      "id": 136
+      "id": 136,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -1956,7 +2832,13 @@
         "86 عبوة"
       ],
       "explanation": "نقسم 96 على 10 ونأخذ الجزء الصحيح فقط.",
-      "id": 137
+      "id": 137,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "مبادئ العرض البصري",
@@ -1969,7 +2851,14 @@
         "إطفاء كل إنارة المتجر"
       ],
       "explanation": "توجيه الإضاءة يحسن الرؤية.",
-      "id": 138
+      "id": 138,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "saSkills",
+        "retail2025",
+        "sudanexam"
+      ]
     },
     {
       "category": "قراءة المخططات والأشكال",
@@ -2006,6 +2895,13 @@
           ],
           "groups": []
         }
+      ],
+      "relevance": "core",
+      "sourceType": "published_topic_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sudanexam",
+        "sudanpdf"
       ]
     },
     {
@@ -2019,7 +2915,13 @@
         "6 وحدة"
       ],
       "explanation": "مجموع الصفوف من 1 إلى 4 = 4 × 5 ÷ 2.",
-      "id": 140
+      "id": 140,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2032,7 +2934,13 @@
         "5 قطعة"
       ],
       "explanation": "الاحتياج هو الكمية المستهدفة ناقص الموجود: 8 − 4.",
-      "id": 141
+      "id": 141,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "مبادئ العرض البصري",
@@ -2045,7 +2953,14 @@
         "تكديس المنتجات بلا فواصل"
       ],
       "explanation": "النقطة المحورية توجه عين العميل.",
-      "id": 142
+      "id": 142,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "saSkills",
+        "retail2025",
+        "sudanexam"
+      ]
     },
     {
       "category": "خدمة العملاء وسلوك العمل",
@@ -2058,7 +2973,14 @@
         "تتركه حتى زيارة المدير"
       ],
       "explanation": "التصحيح والتوثيق جزء من المسؤولية.",
-      "id": 143
+      "id": 143,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "saSkills"
+      ]
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -2071,7 +2993,13 @@
         "تغامر بإطفائه دون تدريب"
       ],
       "explanation": "حماية الأرواح والالتزام بخطة المنشأة أولاً.",
-      "id": 144
+      "id": 144,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "food"
+      ]
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -2084,7 +3012,14 @@
         "حساب مساحة الممر"
       ],
       "explanation": "الرقم يسهل تحديد العبوات المعنية.",
-      "id": 145
+      "id": 145,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "food"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2097,7 +3032,13 @@
         "150 قطعة"
       ],
       "explanation": "الزيادة = 80 − 70.",
-      "id": 146
+      "id": 146,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "الأسعار والترويج والمبيعات",
@@ -2110,7 +3051,14 @@
         "تختار السعر الأعلى من نفسك"
       ],
       "explanation": "الاختلاف يستوجب تصحيحاً واضحاً وفق الإجراءات.",
-      "id": 147
+      "id": 147,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "commerce",
+        "retail2025",
+        "sadafco"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2123,7 +3071,13 @@
         "15 %"
       ],
       "explanation": "النسبة = (السعر القديم − الجديد) ÷ القديم × 100.",
-      "id": 148
+      "id": 148,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -2136,7 +3090,13 @@
         "خفض الأسعار في الشتاء"
       ],
       "explanation": "استمرار ظروف الحفظ يحمي جودة المنتجات.",
-      "id": 149
+      "id": 149,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "food"
+      ]
     },
     {
       "category": "خدمة العملاء وسلوك العمل",
@@ -2149,7 +3109,14 @@
         "تطلب منه الشراء أولاً"
       ],
       "explanation": "المساعدة تشمل تسهيل الوصول.",
-      "id": 150
+      "id": 150,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "saSkills"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2162,7 +3129,13 @@
         "70 قطعة"
       ],
       "explanation": "المتبقي = 80 − 31.",
-      "id": 151
+      "id": 151,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "مبادئ العرض البصري",
@@ -2175,7 +3148,14 @@
         "منع لمس السلع الأخرى"
       ],
       "explanation": "النموذج يساعد العميل على تصور المنتج.",
-      "id": 152
+      "id": 152,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "saSkills",
+        "retail2025",
+        "sudanexam"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2188,7 +3168,13 @@
         "120 ريال"
       ],
       "explanation": "الإجمالي = سعر الوحدة × العدد = 60 × 3.",
-      "id": 153
+      "id": 153,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2201,7 +3187,13 @@
         "70 %"
       ],
       "explanation": "التوفر = عدد الأصناف المتاحة ÷ إجمالي المطلوبة × 100.",
-      "id": 154
+      "id": 154,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -2214,7 +3206,13 @@
         "لأنها ترفع الجرد"
       ],
       "explanation": "المخارج يجب ألا تعاق.",
-      "id": 155
+      "id": 155,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "food"
+      ]
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -2227,11 +3225,18 @@
         "تستبدل الأسعار"
       ],
       "explanation": "تغيير المساحات يحتاج قراراً معتمداً.",
-      "id": 156
+      "id": 156,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "mihani"
+      ]
     },
     {
       "category": "قراءة المخططات والأشكال",
-      "question": "ما عدد العلب التي يحتاج إليها الصف الفارغ لإعادة تناظر العرض حول القطعة المركزية؟",
+      "question": "كم علبة يلزم وضعها في المساحة الفارغة لجعل جانبي المنتج المحوري متناظرين؟",
       "answer": "2",
       "options": [
         "2",
@@ -2260,6 +3265,12 @@
           "type": "note",
           "text": "المستطيلات الفارغة تمثل أماكن العلب الناقصة."
         }
+      ],
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sudanexam"
       ]
     },
     {
@@ -2273,7 +3284,13 @@
         "72 قطعة"
       ],
       "explanation": "عدد الصناديق × الوحدات في الصندوق = 6 × 11.",
-      "id": 158
+      "id": 158,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2286,7 +3303,13 @@
         "15 وحدة"
       ],
       "explanation": "مجموع الصفوف من 1 إلى 6 = 6 × 7 ÷ 2.",
-      "id": 159
+      "id": 159,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2299,7 +3322,13 @@
         "56 قطعة"
       ],
       "explanation": "المتبقي = 64 − 25.",
-      "id": 160
+      "id": 160,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2312,7 +3341,13 @@
         "16 قطعة"
       ],
       "explanation": "العدد = الصفوف × الواجهات × (الوحدة الأمامية + الخلفية): 4 × 3 × 4.",
-      "id": 161
+      "id": 161,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2325,7 +3360,13 @@
         "65 قطعة"
       ],
       "explanation": "الفرق = 65 − 60.",
-      "id": 162
+      "id": 162,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2338,7 +3379,13 @@
         "108 عبوة"
       ],
       "explanation": "نقسم 120 على 12 ونأخذ الجزء الصحيح فقط.",
-      "id": 163
+      "id": 163,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "قراءة المخططات والأشكال",
@@ -2378,6 +3425,13 @@
           ],
           "groups": []
         }
+      ],
+      "relevance": "core",
+      "sourceType": "published_topic_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sudanexam",
+        "sudanpdf"
       ]
     },
     {
@@ -2391,7 +3445,13 @@
         "87 قطعة"
       ],
       "explanation": "الفرق = 87 − 80.",
-      "id": 165
+      "id": 165,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2404,7 +3464,13 @@
         "76 ريال"
       ],
       "explanation": "الخصم = 100 × 25 ÷ 100، والسعر النهائي = 100 − 25.",
-      "id": 166
+      "id": 166,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2417,7 +3483,13 @@
         "55 قطعة"
       ],
       "explanation": "عدد الصناديق × الوحدات في الصندوق = 5 × 10.",
-      "id": 167
+      "id": 167,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -2430,7 +3502,16 @@
         "إزالة الحاجة للمخطط"
       ],
       "explanation": "يمكن أن يسهل مقارنة أصناف معروضة على المستوى نفسه.",
-      "id": 168
+      "id": 168,
+      "relevance": "core",
+      "sourceType": "published_topic_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco",
+        "sudanexam",
+        "sudanpdf"
+      ]
     },
     {
       "category": "مبادئ العرض البصري",
@@ -2443,7 +3524,14 @@
         "استعمال لون يصعب قراءته"
       ],
       "explanation": "التباين يوجه الانتباه عندما يبقى العرض قابلاً للقراءة.",
-      "id": 169
+      "id": 169,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "saSkills",
+        "retail2025",
+        "sudanexam"
+      ]
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -2456,7 +3544,14 @@
         "سد الممر"
       ],
       "explanation": "الموقع المنخفض لا يلغي معايير السلامة.",
-      "id": 170
+      "id": 170,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "mihani"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2469,7 +3564,13 @@
         "190 قطعة"
       ],
       "explanation": "الزيادة = 100 − 90.",
-      "id": 171
+      "id": 171,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "قراءة المخططات والأشكال",
@@ -2500,6 +3601,12 @@
           ],
           "groups": []
         }
+      ],
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sudanexam"
       ]
     },
     {
@@ -2513,7 +3620,15 @@
         "بإخفاء الأحجام الصغيرة"
       ],
       "explanation": "التسلسل يقلل وقت البحث.",
-      "id": 173
+      "id": 173,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco",
+        "sudanexam"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2526,7 +3641,13 @@
         "150 ريال"
       ],
       "explanation": "مبلغ الخصم = 220 × 40 ÷ 100.",
-      "id": 174
+      "id": 174,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2539,7 +3660,13 @@
         "36 وحدة"
       ],
       "explanation": "مجموع الصفوف من 1 إلى 9 = 9 × 10 ÷ 2.",
-      "id": 175
+      "id": 175,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2552,7 +3679,13 @@
         "53 عبوة"
       ],
       "explanation": "نقسم 60 على 7 ونأخذ الجزء الصحيح فقط.",
-      "id": 176
+      "id": 176,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2565,7 +3698,13 @@
         "112 قطعة"
       ],
       "explanation": "عدد الصناديق × الوحدات في الصندوق = 8 × 13.",
-      "id": 177
+      "id": 177,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -2578,7 +3717,16 @@
         "جهاز قارئ باركود"
       ],
       "explanation": "تستغل مساحة الممرات لعرض المنتجات.",
-      "id": 178
+      "id": 178,
+      "relevance": "core",
+      "sourceType": "published_topic_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco",
+        "sudanexam",
+        "sudanpdf"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2591,7 +3739,13 @@
         "42 عبوة"
       ],
       "explanation": "نقسم 48 على 6 ونأخذ الجزء الصحيح فقط.",
-      "id": 179
+      "id": 179,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -2604,7 +3758,14 @@
         "تتركها إلى نهاية الوردية"
       ],
       "explanation": "التسرب خطر تلف وتلوث وانزلاق.",
-      "id": 180
+      "id": 180,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "food"
+      ]
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -2617,7 +3778,15 @@
         "تحديد الرواتب"
       ],
       "explanation": "التنسيق يحسن رؤية المنتج وسهولة الوصول إليه.",
-      "id": 181
+      "id": 181,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco",
+        "sudanexam"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2630,7 +3799,13 @@
         "25 قطعة"
       ],
       "explanation": "العدد = الصفوف × الواجهات × (الوحدة الأمامية + الخلفية): 5 × 4 × 5.",
-      "id": 182
+      "id": 182,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -2643,7 +3818,14 @@
         "الأكبر حجماً"
       ],
       "explanation": "معيار FEFO هو تاريخ الانتهاء لا تاريخ الوصول.",
-      "id": 183
+      "id": 183,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "food"
+      ]
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -2656,7 +3838,15 @@
         "فوق باب الموظفين"
       ],
       "explanation": "نهاية الرف نقطة بارزة مناسبة للعروض.",
-      "id": 184
+      "id": 184,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco",
+        "sudanexam"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2669,7 +3859,13 @@
         "28 وحدة"
       ],
       "explanation": "مجموع الصفوف من 1 إلى 8 = 8 × 9 ÷ 2.",
-      "id": 185
+      "id": 185,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2682,7 +3878,13 @@
         "97 عبوة"
       ],
       "explanation": "نقسم 108 على 11 ونأخذ الجزء الصحيح فقط.",
-      "id": 186
+      "id": 186,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2695,7 +3897,13 @@
         "30 %"
       ],
       "explanation": "النسبة = (السعر القديم − الجديد) ÷ القديم × 100.",
-      "id": 187
+      "id": 187,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2708,7 +3916,13 @@
         "1920 ريال"
       ],
       "explanation": "الإجمالي = سعر الوحدة × العدد = 240 × 9.",
-      "id": 188
+      "id": 188,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -2721,7 +3935,13 @@
         "تجربة خلط عدة مواد"
       ],
       "explanation": "المرجع يوضح الاستخدام الآمن.",
-      "id": 189
+      "id": 189,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "food"
+      ]
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -2734,7 +3954,15 @@
         "وفق سعر الأعلى فقط"
       ],
       "explanation": "هوية الصنف الدقيقة ضرورية للمخزون والتسعير.",
-      "id": 190
+      "id": 190,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "food",
+        "gs1"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2747,7 +3975,13 @@
         "35 قطعة"
       ],
       "explanation": "المتبقي = 40 − 16.",
-      "id": 191
+      "id": 191,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -2760,7 +3994,14 @@
         "وضعها وسط الدفعة"
       ],
       "explanation": "غياب معلومة الصلاحية يستدعي التحقق.",
-      "id": 192
+      "id": 192,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "food"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2773,7 +4014,13 @@
         "63 قطعة"
       ],
       "explanation": "المتبقي = 72 − 28.",
-      "id": 193
+      "id": 193,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "قراءة المخططات والأشكال",
@@ -2803,6 +4050,12 @@
           ],
           "groups": []
         }
+      ],
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sudanexam"
       ]
     },
     {
@@ -2816,7 +4069,13 @@
         "35 صنف"
       ],
       "explanation": "عدد النواقص = 40 − 33.",
-      "id": 195
+      "id": 195,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "الأسعار والترويج والمبيعات",
@@ -2829,7 +4088,14 @@
         "لإلغاء اللافتات"
       ],
       "explanation": "الحملة تحتاج تنسيقاً بين العرض والتوريد.",
-      "id": 196
+      "id": 196,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "commerce",
+        "retail2025",
+        "sadafco"
+      ]
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -2842,7 +4108,16 @@
         "رافعة مستودع"
       ],
       "explanation": "تبرز الرسالة عند موضع الشراء.",
-      "id": 197
+      "id": 197,
+      "relevance": "core",
+      "sourceType": "published_topic_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco",
+        "sudanexam",
+        "sudanpdf"
+      ]
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -2855,7 +4130,14 @@
         "تضعه بممر العملاء"
       ],
       "explanation": "المبلل قد يشير إلى تلف أو مشكلة تشغيلية.",
-      "id": 198
+      "id": 198,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "mihani"
+      ]
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -2868,7 +4150,15 @@
         "حذف الصنف من النظام دون إذن"
       ],
       "explanation": "المخطط والمخزون يجب أن يظلا دقيقين.",
-      "id": 199
+      "id": 199,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco",
+        "sudanexam"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2881,7 +4171,13 @@
         "47 صنف"
       ],
       "explanation": "عدد النواقص = 55 − 45.",
-      "id": 200
+      "id": 200,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "مبادئ العرض البصري",
@@ -2894,7 +4190,15 @@
         "حصر العرض في لون واحد"
       ],
       "explanation": "التوازن يساعد على راحة النظر.",
-      "id": 201
+      "id": 201,
+      "relevance": "core",
+      "sourceType": "published_topic_reviewed",
+      "sourceIds": [
+        "saSkills",
+        "retail2025",
+        "sudanexam",
+        "sudanpdf"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2907,7 +4211,13 @@
         "26 قطعة"
       ],
       "explanation": "الاحتياج هو الكمية المستهدفة ناقص الموجود: 15 − 11.",
-      "id": 202
+      "id": 202,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "خدمة العملاء وسلوك العمل",
@@ -2920,7 +4230,14 @@
         "تترك عربة مسدودة"
       ],
       "explanation": "يجب مراعاة الحركة والسلامة.",
-      "id": 203
+      "id": 203,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "saSkills"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2933,7 +4250,13 @@
         "64 عبوة"
       ],
       "explanation": "نقسم 72 على 8 ونأخذ الجزء الصحيح فقط.",
-      "id": 204
+      "id": 204,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2946,7 +4269,13 @@
         "16 قطعة"
       ],
       "explanation": "الاحتياج هو الكمية المستهدفة ناقص الموجود: 10 − 6.",
-      "id": 205
+      "id": 205,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -2959,7 +4288,13 @@
         "70 %"
       ],
       "explanation": "التوفر = عدد الأصناف المتاحة ÷ إجمالي المطلوبة × 100.",
-      "id": 206
+      "id": 206,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "قراءة المخططات والأشكال",
@@ -2991,6 +4326,12 @@
             }
           ]
         }
+      ],
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sudanexam"
       ]
     },
     {
@@ -3004,7 +4345,14 @@
         "الأكثر سعراً يخرج أولاً"
       ],
       "explanation": "تعطي الأولوية لتاريخ انتهاء الصلاحية.",
-      "id": 208
+      "id": 208,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "food"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3017,7 +4365,13 @@
         "64 قطعة"
       ],
       "explanation": "العدد = الصفوف × الواجهات × (الوحدة الأمامية + الخلفية): 8 × 7 × 8.",
-      "id": 209
+      "id": 209,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3030,7 +4384,13 @@
         "51 %"
       ],
       "explanation": "النسبة = (السعر القديم − الجديد) ÷ القديم × 100.",
-      "id": 210
+      "id": 210,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -3043,7 +4403,15 @@
         "وضع الأسعار في المخزن"
       ],
       "explanation": "يذكّر العملاء بسلع مرتبطة باحتياجاتهم.",
-      "id": 211
+      "id": 211,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco",
+        "sudanexam"
+      ]
     },
     {
       "category": "مبادئ العرض البصري",
@@ -3056,7 +4424,14 @@
         "إعادة كتابة الأسعار"
       ],
       "explanation": "الالتزام بالمخطط يحافظ على اتساق العرض.",
-      "id": 212
+      "id": 212,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "saSkills",
+        "retail2025",
+        "sudanexam"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3069,7 +4444,13 @@
         "49 قطعة"
       ],
       "explanation": "المتبقي = 56 − 22.",
-      "id": 213
+      "id": 213,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3082,7 +4463,13 @@
         "91 قطعة"
       ],
       "explanation": "عدد الصناديق × الوحدات في الصندوق = 7 × 12.",
-      "id": 214
+      "id": 214,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "الأسعار والترويج والمبيعات",
@@ -3095,7 +4482,14 @@
         "استبدال المنتج دون علمه"
       ],
       "explanation": "البيع المكمل يعرض فائدة دون إكراه.",
-      "id": 215
+      "id": 215,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "commerce",
+        "retail2025",
+        "sadafco"
+      ]
     },
     {
       "category": "مبادئ العرض البصري",
@@ -3108,7 +4502,15 @@
         "عدم مراجعتها"
       ],
       "explanation": "زاوية العميل تكشف مشكلات لا تظهر أثناء الترتيب.",
-      "id": 216
+      "id": 216,
+      "relevance": "core",
+      "sourceType": "published_topic_reviewed",
+      "sourceIds": [
+        "saSkills",
+        "retail2025",
+        "sudanexam",
+        "sudanpdf"
+      ]
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -3121,7 +4523,14 @@
         "تخفض السعر دون موافقة"
       ],
       "explanation": "المتابعة المبكرة تحد من فقدان المبيعات.",
-      "id": 217
+      "id": 217,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "food"
+      ]
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -3134,7 +4543,14 @@
         "تنتظر نفادها"
       ],
       "explanation": "الاستدعاء يستوجب منع تداول المعني به وفق التعليمات.",
-      "id": 218
+      "id": 218,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "food"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3147,7 +4563,13 @@
         "14 واجهة"
       ],
       "explanation": "عدد الواجهات = 3 × 7 = 21.",
-      "id": 219
+      "id": 219,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -3160,7 +4582,15 @@
         "تزيل معلومات الحجم"
       ],
       "explanation": "تمييز SKU والحجم يحمي دقة السعر.",
-      "id": 220
+      "id": 220,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "mihani",
+        "gs1"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3173,7 +4603,13 @@
         "1400 ريال"
       ],
       "explanation": "الإجمالي = سعر الوحدة × العدد = 200 × 8.",
-      "id": 221
+      "id": 221,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "الأسعار والترويج والمبيعات",
@@ -3186,7 +4622,14 @@
         "مساحة المكتب"
       ],
       "explanation": "التوفر يقيس قدرة العميل على إيجاد الصنف.",
-      "id": 222
+      "id": 222,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "commerce",
+        "retail2025",
+        "sadafco"
+      ]
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -3199,7 +4642,14 @@
         "تخلطها مع التالف بلا تسجيل"
       ],
       "explanation": "فحص حالة المرتجع يمنع إعادة منتج غير صالح.",
-      "id": 223
+      "id": 223,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "food"
+      ]
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -3212,7 +4662,13 @@
         "السير فوقه"
       ],
       "explanation": "منع الانزلاق أولاً.",
-      "id": 224
+      "id": 224,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "food"
+      ]
     },
     {
       "category": "الأسعار والترويج والمبيعات",
@@ -3225,7 +4681,14 @@
         "تطلب الدفع قبل التوفر بلا إذن"
       ],
       "explanation": "الشفافية تمنع تضليل العميل.",
-      "id": 225
+      "id": 225,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "commerce",
+        "retail2025",
+        "sadafco"
+      ]
     },
     {
       "category": "السلامة والصحة وجودة المنتج",
@@ -3238,7 +4701,13 @@
         "حمل العبوة أمام الوجه"
       ],
       "explanation": "التقييم والمساعدة يحدان من الإصابة.",
-      "id": 226
+      "id": 226,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "food"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3251,7 +4720,13 @@
         "110 قطعة"
       ],
       "explanation": "الزيادة = 60 − 50.",
-      "id": 227
+      "id": 227,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "مبادئ العرض البصري",
@@ -3264,7 +4739,14 @@
         "لأنها تمنع الجرد فقط"
       ],
       "explanation": "المعلومة المرئية أساسية لاتخاذ القرار.",
-      "id": 228
+      "id": 228,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "saSkills",
+        "retail2025",
+        "sudanexam"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3277,7 +4759,13 @@
         "60 ريال"
       ],
       "explanation": "الخصم = 80 × 20 ÷ 100، والسعر النهائي = 80 − 16.",
-      "id": 229
+      "id": 229,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -3290,7 +4778,14 @@
         "تلغي منتجات المستوى الأوسط"
       ],
       "explanation": "القرار يأخذ الأداء والحمولة والخطة في الاعتبار.",
-      "id": 230
+      "id": 230,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "mihani"
+      ]
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -3303,7 +4798,14 @@
         "تستخدم بطاقة أقرب صنف"
       ],
       "explanation": "تحتاج السلعة الجديدة مكاناً وهوية سعرية معتمدة.",
-      "id": 231
+      "id": 231,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "mihani"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3316,7 +4818,13 @@
         "30 ريال"
       ],
       "explanation": "الخصم = 40 × 10 ÷ 100، والسعر النهائي = 40 − 4.",
-      "id": 232
+      "id": 232,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -3329,7 +4837,15 @@
         "حمل الطرود الكبيرة"
       ],
       "explanation": "الفواصل تساعد في ثبات ترتيب المنتجات.",
-      "id": 233
+      "id": 233,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco",
+        "sudanexam"
+      ]
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -3342,7 +4858,15 @@
         "عدد الموظفين"
       ],
       "explanation": "يقيس مساحة الظهور المرئي للصنف.",
-      "id": 234
+      "id": 234,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco",
+        "sudanexam"
+      ]
     },
     {
       "category": "التقارير والتنفيذ والمتابعة",
@@ -3355,7 +4879,13 @@
         "التخلص من البطاقات"
       ],
       "explanation": "فهم المطلوب يقلل الأخطاء.",
-      "id": 235
+      "id": 235,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "sadafco",
+        "mihani"
+      ]
     },
     {
       "category": "خدمة العملاء وسلوك العمل",
@@ -3368,7 +4898,14 @@
         "تتجاهله"
       ],
       "explanation": "الهدوء يساعد على حل المشكلة.",
-      "id": 236
+      "id": 236,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "saSkills"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3381,7 +4918,13 @@
         "43 قطعة"
       ],
       "explanation": "الفرق = 43 − 40.",
-      "id": 237
+      "id": 237,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3394,7 +4937,13 @@
         "960 ريال"
       ],
       "explanation": "الإجمالي = سعر الوحدة × العدد = 160 × 7.",
-      "id": 238
+      "id": 238,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3407,7 +4956,13 @@
         "39 صنف"
       ],
       "explanation": "عدد النواقص = 45 − 37.",
-      "id": 239
+      "id": 239,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -3420,7 +4975,15 @@
         "تسجيل المبيعات"
       ],
       "explanation": "يساعد في استغلال المساحة المحيطية بالمتجر.",
-      "id": 240
+      "id": 240,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco",
+        "sudanexam"
+      ]
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -3433,7 +4996,16 @@
         "منع العميل من المقارنة"
       ],
       "explanation": "الامتداد الرأسي يعزز حضور العلامة عبر الرفوف.",
-      "id": 241
+      "id": 241,
+      "relevance": "core",
+      "sourceType": "published_topic_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco",
+        "sudanexam",
+        "sudanpdf"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3446,7 +5018,13 @@
         "131 ريال"
       ],
       "explanation": "مبلغ الخصم = 260 × 50 ÷ 100.",
-      "id": 242
+      "id": 242,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3459,7 +5037,13 @@
         "16 واجهة"
       ],
       "explanation": "عدد الواجهات = 3 × 8 = 24.",
-      "id": 243
+      "id": 243,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -3472,7 +5056,15 @@
         "طباعة الملصقات"
       ],
       "explanation": "التبريد يحافظ على المنتجات حسب متطلبات حفظها.",
-      "id": 244
+      "id": 244,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco",
+        "sudanexam"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3485,7 +5077,13 @@
         "18 واجهة"
       ],
       "explanation": "عدد الواجهات = 3 × 9 = 27.",
-      "id": 245
+      "id": 245,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "عرض المنتجات ووحدات العرض",
@@ -3498,7 +5096,15 @@
         "نقل بطاقات الأسعار بعيداً"
       ],
       "explanation": "وضوح العبوات يتيح المقارنة.",
-      "id": 246
+      "id": 246,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco",
+        "sudanexam"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3511,7 +5117,13 @@
         "32 قطعة"
       ],
       "explanation": "الفرق = 32 − 30.",
-      "id": 247
+      "id": 247,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3524,7 +5136,13 @@
         "16 وحدة"
       ],
       "explanation": "مجموع الصفوف من 1 إلى 5 = 5 × 6 ÷ 2.",
-      "id": 248
+      "id": 248,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3537,7 +5155,13 @@
         "130 قطعة"
       ],
       "explanation": "الزيادة = 70 − 60.",
-      "id": 249
+      "id": 249,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3550,7 +5174,13 @@
         "45 وحدة"
       ],
       "explanation": "مجموع الصفوف من 1 إلى 10 = 10 × 11 ÷ 2.",
-      "id": 250
+      "id": 250,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "التقارير والتنفيذ والمتابعة",
@@ -3563,7 +5193,13 @@
         "استبدال الجرد"
       ],
       "explanation": "الصورة تدعم التحقق عندما تكون مصرحاً بها.",
-      "id": 251
+      "id": 251,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "sadafco",
+        "mihani"
+      ]
     },
     {
       "category": "حسابات العرض والمخزون والتخفيضات",
@@ -3576,7 +5212,13 @@
         "70 %"
       ],
       "explanation": "التوفر = عدد الأصناف المتاحة ÷ إجمالي المطلوبة × 100.",
-      "id": 252
+      "id": 252,
+      "relevance": "supplementary",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "numeracy",
+        "retail2025"
+      ]
     },
     {
       "category": "مواقف تطبيقية متنوعة",
@@ -3589,7 +5231,14 @@
         "دفع الكومة نحو العميل"
       ],
       "explanation": "الحصول على السلعة يجب ألا يعرّض أحداً للخطر.",
-      "id": 253
+      "id": 253,
+      "relevance": "core",
+      "sourceType": "original_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "mihani"
+      ]
     },
     {
       "category": "المخزون والتدوير والصلاحية",
@@ -3602,7 +5251,1885 @@
         "رفع صلاحية المنتج"
       ],
       "explanation": "الرمز يساعد على تعريف الصنف ولا يغني عن الفحص.",
-      "id": 254
+      "id": 254,
+      "relevance": "core",
+      "sourceType": "published_topic_reviewed",
+      "sourceIds": [
+        "retail2025",
+        "sadafco",
+        "food",
+        "mihani",
+        "gs1"
+      ]
+    },
+    {
+      "id": 255,
+      "category": "عرض المنتجات ووحدات العرض",
+      "question": "وجدت مخطط الرف مرسوماً من جهة العميل، وأنت تقف خلف الوحدة. كيف تحدد موضع المنتج الصحيح؟",
+      "options": [
+        "تحدد اتجاه الوحدة والجهة المرجعية للمخطط قبل ترتيبها",
+        "تقرأ المخطط بالاتجاه نفسه دون اعتبار موقعك",
+        "تعكس جميع الأصناف دائماً",
+        "تعتمد على أقرب بطاقة سعر فقط"
+      ],
+      "answer": "تحدد اتجاه الوحدة والجهة المرجعية للمخطط قبل ترتيبها",
+      "explanation": "تحديد اتجاه النظر يمنع تنفيذ المخطط معكوساً.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco"
+      ]
+    },
+    {
+      "id": 256,
+      "category": "عرض المنتجات ووحدات العرض",
+      "question": "تُظهر تعليمات الحملة استخدام رف مستقل ذو واجهتين، لكن الموقع المتاح يلاصق الجدار. ما الإجراء؟",
+      "options": [
+        "تستخدم الرف المستقل مهما تعذر الوصول إلى وجهه الثاني",
+        "تدير الوحدة نحو المخرج",
+        "توزع السلع على وحدات أخرى دون تسجيل",
+        "تطلب توجيهاً لاختيار وحدة بديلة مناسبة ومصرح بها"
+      ],
+      "answer": "تطلب توجيهاً لاختيار وحدة بديلة مناسبة ومصرح بها",
+      "explanation": "نوع الوحدة ينبغي أن يناسب الموقع والخطة وإتاحة الوصول.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco"
+      ]
+    },
+    {
+      "id": 257,
+      "category": "عرض المنتجات ووحدات العرض",
+      "question": "يتضمن المخطط أربع واجهات لصنف وثلاث وحدات عمقاً خلف كل واجهة، لكن العبوات الجديدة أكبر. ما الإجراء؟",
+      "options": [
+        "تعد الواجهات فقط وتتجاهل العمق",
+        "تضغط التصميم القديم بإجبار العبوات على الدخول",
+        "تقيس المساحة الفعلية وتطلب مراجعة الترتيب قبل التنفيذ",
+        "تزيد الحمل فوق حدود الرف"
+      ],
+      "answer": "تقيس المساحة الفعلية وتطلب مراجعة الترتيب قبل التنفيذ",
+      "explanation": "تغيّر الأبعاد يؤثر في السعة الفعلية ويحتاج تكييفاً معتمداً.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco"
+      ]
+    },
+    {
+      "id": 258,
+      "category": "عرض المنتجات ووحدات العرض",
+      "question": "أي عرض يحقق الفصل بين نكهتين متشابهتي التغليف دون تعطيل المخطط؟",
+      "options": [
+        "ترتيب كل نكهة في نطاقها مع فاصل أو بطاقة تعريف مناسبة",
+        "التناوب بين النكهتين في كل صف",
+        "توجيه إحداهما إلى الخلف لتسهيل التمييز",
+        "جمع النكهتين تحت بطاقة واحدة"
+      ],
+      "answer": "ترتيب كل نكهة في نطاقها مع فاصل أو بطاقة تعريف مناسبة",
+      "explanation": "الفصل البصري والملصقات يحدان من الالتباس.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco"
+      ]
+    },
+    {
+      "id": 259,
+      "category": "عرض المنتجات ووحدات العرض",
+      "question": "ما الفرق بين حامل عرض أرضي ورف اعتيادي؟",
+      "options": [
+        "الحامل مخصص حصراً للمنتجات المبردة",
+        "الحامل يغني عن بطاقة السعر",
+        "الحامل مستقل ويمكن تخصيصه لحملة في موقع معتمد",
+        "الحامل يصلح دائماً لتجاوز سعة الرف"
+      ],
+      "answer": "الحامل مستقل ويمكن تخصيصه لحملة في موقع معتمد",
+      "explanation": "اختيار الحامل يعتمد على موقع الحملة وحجم المعروض وسلامته.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco"
+      ]
+    },
+    {
+      "id": 260,
+      "category": "عرض المنتجات ووحدات العرض",
+      "question": "كيف تثبت صورة منتج على لوحة تعريف الرف عند تغيير شكل العبوة؟",
+      "options": [
+        "تحذف اسم المنتج وتبقي الصورة فقط",
+        "تعتمد الصورة القديمة دائماً ما دام الاسم قريباً",
+        "تستخدم صور أي عبوة لنفس العلامة",
+        "تتحقق من إصدار العبوة وتطلب تحديث المادة المعتمدة إن اختلفت"
+      ],
+      "answer": "تتحقق من إصدار العبوة وتطلب تحديث المادة المعتمدة إن اختلفت",
+      "explanation": "الصور يجب أن تمثل السلعة المعروضة بدقة.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco"
+      ]
+    },
+    {
+      "id": 261,
+      "category": "عرض المنتجات ووحدات العرض",
+      "question": "أثناء فك كرتون عرض جديد، توجد أسهم وتعليمات فتح من المصنع. كيف تتبعها؟",
+      "options": [
+        "تكسر الكرتون بالقوة",
+        "تترك العبوات داخل كرتون غير مناسب للعرض",
+        "تفتح وفق التعليمات مع حماية العبوات",
+        "تستخدم أي أداة حادة قرب العبوات"
+      ],
+      "answer": "تفتح وفق التعليمات مع حماية العبوات",
+      "explanation": "تعليمات الفك تحمي السلعة وتسمح بعرض سليم.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco"
+      ]
+    },
+    {
+      "id": 262,
+      "category": "عرض المنتجات ووحدات العرض",
+      "question": "ما المقصود بحصة الرف؟",
+      "options": [
+        "حصة الموظف من ربح المتجر",
+        "المساحة أو عدد الواجهات المخصصة لصنف أو علامة نسبة إلى العرض المحدد",
+        "نسبة الخصم على الصنف",
+        "عدد القطع التي تم استلامها في اليوم"
+      ],
+      "answer": "المساحة أو عدد الواجهات المخصصة لصنف أو علامة نسبة إلى العرض المحدد",
+      "explanation": "تقييم الحصة يعتمد على المساحة أو الواجهات المتفق عليها.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco"
+      ]
+    },
+    {
+      "id": 263,
+      "category": "عرض المنتجات ووحدات العرض",
+      "question": "ما فائدة عرض عينة من منتج مغلف إذا سمحت سياسة المتجر؟",
+      "options": [
+        "استبدال الملصق الأصلي بورقة غير موثقة",
+        "إظهار خصائص المنتج دون إتلاف وحدات البيع",
+        "استخدام أي وحدة وفتحها دون تسجيل",
+        "إلغاء المخزون من النظام"
+      ],
+      "answer": "إظهار خصائص المنتج دون إتلاف وحدات البيع",
+      "explanation": "العينة توضح المنتج وفق إجراء يحمي الكمية والجودة.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco"
+      ]
+    },
+    {
+      "id": 264,
+      "category": "عرض المنتجات ووحدات العرض",
+      "question": "عند ضبط ارتفاع رف قابل للتعديل، ماذا تفحص قبل تعبئته؟",
+      "options": [
+        "عدد أسعار الحملة",
+        "ثبات نقاط التثبيت والمسافة الكافية وحمولة الرف",
+        "لون حافة الرف فقط",
+        "وجود عربات قريبة لتسريع العمل"
+      ],
+      "answer": "ثبات نقاط التثبيت والمسافة الكافية وحمولة الرف",
+      "explanation": "التثبيت والأبعاد والقدرة التحميلية شروط لجاهزية الوحدة.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "retail2025",
+        "saSkills",
+        "sadafco"
+      ]
+    },
+    {
+      "id": 265,
+      "category": "مبادئ العرض البصري",
+      "question": "اختر ترتيباً بصرياً يبرز منتجاً جديداً دون التأثير في سهولة مقارنة بقية المنتجات.",
+      "options": [
+        "منتج محوري كبير يحجب الأصناف المجاورة",
+        "توزيع المنتجات بلا فاصل بينها",
+        "تكرار الملصقات على كل سطح متاح",
+        "موقع محوري واضح مع مجموعات منظمة وبطاقات مقروءة"
+      ],
+      "answer": "موقع محوري واضح مع مجموعات منظمة وبطاقات مقروءة",
+      "explanation": "الإبراز لا يعني التضحية بوضوح الأصناف الأخرى.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "retail2025",
+        "saSkills"
+      ]
+    },
+    {
+      "id": 266,
+      "category": "مبادئ العرض البصري",
+      "question": "أي ترتيب يعبّر عن التدرج في العرض؟",
+      "options": [
+        "توزيع الأسعار دون علاقة بالأحجام",
+        "وضع الأحجام عشوائياً وتكرار اللون فقط",
+        "تنسيق عبوات بأحجام متصاعدة بشكل متسق وآمن",
+        "عرض كل منتج في قسم منفصل"
+      ],
+      "answer": "تنسيق عبوات بأحجام متصاعدة بشكل متسق وآمن",
+      "explanation": "التدرج ينظم الانتقال البصري بين العناصر.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "retail2025",
+        "saSkills"
+      ]
+    },
+    {
+      "id": 267,
+      "category": "مبادئ العرض البصري",
+      "question": "ما وظيفة التناسق مع الهوية البصرية للمتجر عند تجهيز الحملة؟",
+      "options": [
+        "تغيير تغليف الشركة المصنعة",
+        "إجبار جميع المنتجات على اللون نفسه",
+        "المحافظة على وضوح الرسالة وتوحيد شكل العرض",
+        "إلباس الرفوف مواد تخفي الأسعار"
+      ],
+      "answer": "المحافظة على وضوح الرسالة وتوحيد شكل العرض",
+      "explanation": "الهوية توجه شكل المواد والعرض دون تغيير المنتج.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "retail2025",
+        "saSkills"
+      ]
+    },
+    {
+      "id": 268,
+      "category": "مبادئ العرض البصري",
+      "question": "بعد تركيب لوحة دعائية، تعذر على بعض العملاء الوصول إلى العبوات. كيف تحسن العرض؟",
+      "options": [
+        "تعدل مكان اللوحة ضمن الإجراء وتختبر الوصول والوضوح",
+        "تتركها لأنها تحقق جذباً بصرياً",
+        "تنقل جميع العبوات إلى أعلى رف",
+        "تطلب من العملاء الانتظار حتى انتهاء الحملة"
+      ],
+      "answer": "تعدل مكان اللوحة ضمن الإجراء وتختبر الوصول والوضوح",
+      "explanation": "العرض يجب أن يكون واضحاً وقابلاً للاستخدام.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "retail2025",
+        "saSkills"
+      ]
+    },
+    {
+      "id": 269,
+      "category": "مبادئ العرض البصري",
+      "question": "ما فائدة وضع عبوات العرض على مستويات ارتفاع متدرجة عندما يسمح المخطط؟",
+      "options": [
+        "إلغاء الحاجة إلى تثبيت الوحدات",
+        "تعويض نقص الصلاحية",
+        "زيادة السعر تلقائياً",
+        "إظهار العبوات الخلفية وتقليل حجب رؤيتها"
+      ],
+      "answer": "إظهار العبوات الخلفية وتقليل حجب رؤيتها",
+      "explanation": "الارتفاع المتدرج يفيد الرؤية إذا كان مستقراً.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "retail2025",
+        "saSkills"
+      ]
+    },
+    {
+      "id": 270,
+      "category": "مبادئ العرض البصري",
+      "question": "إذا كانت الواجهة تعرض رسالة موسمية لا تناسب الحملة الحالية، كيف تتصرف؟",
+      "options": [
+        "تستبدل المادة وفق جدول الحملة والهوية المعتمدة",
+        "تضيف إعلاناً جديداً فوق القديم بدون إزالة",
+        "تتركها حتى نفاد جميع المنتجات",
+        "تغير سعر كل صنف ليوافق الموسم"
+      ],
+      "answer": "تستبدل المادة وفق جدول الحملة والهوية المعتمدة",
+      "explanation": "المادة الحديثة تمنع اللبس وتحافظ على اتساق العرض.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "retail2025",
+        "saSkills"
+      ]
+    },
+    {
+      "id": 271,
+      "category": "المخزون والتدوير والصلاحية",
+      "question": "خلال جولة صباحية، الصنف غير متاح على الرف لكن النظام يظهر 24 وحدة. ما أول تحقق ميداني؟",
+      "options": [
+        "طلب شحنة جديدة مباشرة",
+        "اعتبار كل 24 وحدة قابلة للبيع",
+        "تسجيل نفاد المتجر كاملاً دون فحص",
+        "التحقق من وجود الوحدات القابلة للبيع في المخزن أو مواقع العرض الأخرى"
+      ],
+      "answer": "التحقق من وجود الوحدات القابلة للبيع في المخزن أو مواقع العرض الأخرى",
+      "explanation": "قد يكون النفاد موضعياً أو الكمية المسجلة بحاجة للمراجعة.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sadafco",
+        "retail2025",
+        "food"
+      ]
+    },
+    {
+      "id": 272,
+      "category": "المخزون والتدوير والصلاحية",
+      "question": "عندما تصل دفعة جديدة من منتج ذي صلاحية، ما البيانات التي تقارنها قبل التعبئة؟",
+      "options": [
+        "لون صندوق النقل وتاريخه",
+        "عدد العبوات بلا تواريخ",
+        "سعر الشراء فقط",
+        "تاريخ الانتهاء وهوية الصنف وحالة كل دفعة"
+      ],
+      "answer": "تاريخ الانتهاء وهوية الصنف وحالة كل دفعة",
+      "explanation": "المطابقة والتدوير يقللان خطر الخلط والتلف.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sadafco",
+        "retail2025",
+        "food"
+      ]
+    },
+    {
+      "id": 273,
+      "category": "المخزون والتدوير والصلاحية",
+      "question": "لماذا تُراجع مخزون الرف بعد عطلة أو حملة مبيعات كبيرة؟",
+      "options": [
+        "لأن الحاجة للمخطط تنتهي",
+        "لأن جميع الأسعار تتغير بالضرورة",
+        "لأن معدل السحب قد يتغير وتظهر نواقص تحتاج إعادة تعبئة",
+        "لأن المنتجات تتوقف عن البيع بعد العطلة"
+      ],
+      "answer": "لأن معدل السحب قد يتغير وتظهر نواقص تحتاج إعادة تعبئة",
+      "explanation": "حركة الطلب تؤثر في تكرار متابعة التوفر.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sadafco",
+        "retail2025",
+        "food"
+      ]
+    },
+    {
+      "id": 274,
+      "category": "المخزون والتدوير والصلاحية",
+      "question": "توجد 6 وحدات قابلة للبيع و4 وحدات معزولة للتلف من الصنف نفسه. ماذا تسجل في متابعة توفر المعروض؟",
+      "options": [
+        "6 وحدات قابلة للبيع مع تسجيل الأربع المتضررة منفصلة",
+        "تحذف الصنف لأن بعضه تالف",
+        "4 وحدات متاحة لأن التالف أسهل عدّاً",
+        "10 وحدات كلها متاحة"
+      ],
+      "answer": "6 وحدات قابلة للبيع مع تسجيل الأربع المتضررة منفصلة",
+      "explanation": "تمييز الكميات القابلة للبيع يمنع تقدير التوفر بصورة مضللة.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sadafco",
+        "retail2025",
+        "food"
+      ]
+    },
+    {
+      "id": 275,
+      "category": "المخزون والتدوير والصلاحية",
+      "question": "يعرض النظام رصيداً سالباً لصنف على الرف. ماذا تفعل؟",
+      "options": [
+        "تراجع الهوية والعد وتبلغ المختص لمعالجة اختلاف السجل",
+        "تضع صفراً دون صلاحية",
+        "تخفي الوحدات المتوفرة",
+        "تعيد المنتج إلى المورد فوراً"
+      ],
+      "answer": "تراجع الهوية والعد وتبلغ المختص لمعالجة اختلاف السجل",
+      "explanation": "الرصيد السالب إشارة اختلاف يستلزم التحقق.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sadafco",
+        "retail2025",
+        "food"
+      ]
+    },
+    {
+      "id": 276,
+      "category": "المخزون والتدوير والصلاحية",
+      "question": "متى تتابع طلب إعادة التوريد قبل النفاد؟",
+      "options": [
+        "بعد انتهاء صلاحية المنتج",
+        "عندما يصبح الرصيد صفراً فقط دائماً",
+        "عند بلوغ الحد المحدد مع مراعاة سرعة السحب ومدة التوريد",
+        "عند امتلاء المخزن"
+      ],
+      "answer": "عند بلوغ الحد المحدد مع مراعاة سرعة السحب ومدة التوريد",
+      "explanation": "التنبيه المبكر يدعم توفر المنتج.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sadafco",
+        "retail2025",
+        "food"
+      ]
+    },
+    {
+      "id": 277,
+      "category": "المخزون والتدوير والصلاحية",
+      "question": "وجدت تشغيلة قصيرة الصلاحية لكنها لا تزال صالحة. ما التصرف؟",
+      "options": [
+        "تخفض سعرها تلقائياً بلا توجيه",
+        "ترمي جميع العبوات بلا تسجيل",
+        "تطبق سياسة التعامل مع قرب الانتهاء وتبلغ المسؤول عند الحاجة",
+        "تجدد التاريخ من تلقاء نفسك"
+      ],
+      "answer": "تطبق سياسة التعامل مع قرب الانتهاء وتبلغ المسؤول عند الحاجة",
+      "explanation": "سياسة قرب انتهاء الصلاحية تختلف عن التعامل مع المنتج المنتهي.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sadafco",
+        "retail2025",
+        "food"
+      ]
+    },
+    {
+      "id": 278,
+      "category": "المخزون والتدوير والصلاحية",
+      "question": "ما سبب إعادة المخزون الزائد إلى مكان تخزينه الصحيح بعد تعبئة الرف؟",
+      "options": [
+        "لترك الفراغات خلف المنتجات",
+        "لإلغاء تسجيل الصنف",
+        "منع الازدحام وحفظ المنتج وسهولة تتبعه",
+        "لمنع العميل من شراء الكميات"
+      ],
+      "answer": "منع الازدحام وحفظ المنتج وسهولة تتبعه",
+      "explanation": "المخزون الزائد لا ينبغي أن يحجب العرض أو يعيق الممر.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sadafco",
+        "retail2025",
+        "food"
+      ]
+    },
+    {
+      "id": 279,
+      "category": "الأسعار والترويج والمبيعات",
+      "question": "بموجب ضوابط وزارة التجارة السعودية للعروض المخفضة المرخصة، ما البيانات السعرية التي يجب توضيحها للعميل؟",
+      "options": [
+        "نسبة الربح لكل قطعة",
+        "سعر المورد الخاص بالمتجر",
+        "السعر بعد الخصم فقط دون مقارنة",
+        "السعر الاعتيادي قبل التخفيض والسعر بعده"
+      ],
+      "answer": "السعر الاعتيادي قبل التخفيض والسعر بعده",
+      "explanation": "توضيح السعرين يسهل معرفة مقدار الخصم الحقيقي.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "commerce",
+        "retail2025",
+        "sadafco"
+      ]
+    },
+    {
+      "id": 280,
+      "category": "الأسعار والترويج والمبيعات",
+      "question": "أي إجراء أفضل إذا طلب منك مسؤول الحملة تعليق إعلان تخفيض قبل تأكيد الترخيص؟",
+      "options": [
+        "تعليق الإعلان فقط على باب المخزن",
+        "عرضه دون ذكر نسبة الخصم",
+        "التحقق من وجود الترخيص ومواعيد الحملة قبل تعليق الإعلان",
+        "نشره أولاً واستكمال الترخيص لاحقاً"
+      ],
+      "answer": "التحقق من وجود الترخيص ومواعيد الحملة قبل تعليق الإعلان",
+      "explanation": "ضوابط التخفيضات السعودية تشترط الترخيص قبل الإعلان.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "commerce",
+        "retail2025",
+        "sadafco"
+      ]
+    },
+    {
+      "id": 281,
+      "category": "الأسعار والترويج والمبيعات",
+      "question": "أُعد إعلان لمنتجات مشمولة بحملة لمدة أسبوع، لكن التخفيض لم يبدأ بعد. ماذا تفعل عند تجهيز العرض؟",
+      "options": [
+        "تضع السعرين كأن العرض سارٍ بالفعل",
+        "تزيل بطاقات الأسعار حتى يبدأ العرض",
+        "تنسق توقيت عرض السعر الترويجي مع بداية الحملة المعتمدة",
+        "تغير السعر قبل الموعد بوقت تختاره"
+      ],
+      "answer": "تنسق توقيت عرض السعر الترويجي مع بداية الحملة المعتمدة",
+      "explanation": "التاريخ الصحيح يحد من الخلاف والتضليل.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "commerce",
+        "retail2025",
+        "sadafco"
+      ]
+    },
+    {
+      "id": 282,
+      "category": "الأسعار والترويج والمبيعات",
+      "question": "ماذا تتحقق منه عند استخدام إعلان بنسبة خصم تتراوح من 10% إلى 30%؟",
+      "options": [
+        "إزالة النطاق والاكتفاء بكلمة فرصة",
+        "وضوح نطاق التخفيض ومطابقته للأصناف المشمولة فعلاً",
+        "اعتبار كل صنف مخفضاً بنسبة 30%",
+        "تطبيق أقل نسبة على كل المنتجات دون مراجعة"
+      ],
+      "answer": "وضوح نطاق التخفيض ومطابقته للأصناف المشمولة فعلاً",
+      "explanation": "النسب المعلنة يجب أن تكون محددة وصحيحة.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "commerce",
+        "retail2025",
+        "sadafco"
+      ]
+    },
+    {
+      "id": 283,
+      "category": "الأسعار والترويج والمبيعات",
+      "question": "إذا سأل عميل عن صلاحية عروض التخفيض المرخصة، ما الوسيلة الملائمة للتحقق من الترخيص؟",
+      "options": [
+        "الاعتماد على تاريخ وصول البضاعة",
+        "فحص رقم الرف فقط",
+        "الرجوع للترخيص المعروض ورمز التحقق المخصص له",
+        "قراءة الباركود التجاري على أي عبوة"
+      ],
+      "answer": "الرجوع للترخيص المعروض ورمز التحقق المخصص له",
+      "explanation": "رمز الترخيص مختلف عن معرف المنتج.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "commerce",
+        "retail2025",
+        "sadafco"
+      ]
+    },
+    {
+      "id": 284,
+      "category": "الأسعار والترويج والمبيعات",
+      "question": "هل يجوز توجيه العميل لشراء منتج زائد شرطاً للحصول على كل عرض دون التحقق من الشروط المعتمدة؟",
+      "options": [
+        "نعم، لأن الهدف زيادة المبيعات",
+        "نعم إذا كان المنتج من نفس العلامة",
+        "يمكن تغيير شرط العرض لكل عميل",
+        "لا، توضح الشروط الحقيقية وتحترم حرية الاختيار"
+      ],
+      "answer": "لا، توضح الشروط الحقيقية وتحترم حرية الاختيار",
+      "explanation": "حقوق العميل والوضوح مقدمة على زيادة السلة.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "commerce",
+        "retail2025",
+        "sadafco"
+      ]
+    },
+    {
+      "id": 285,
+      "category": "الأسعار والترويج والمبيعات",
+      "question": "يريد عميل التأكد من إمكانية رد منتج مخفض. ماذا توضح له؟",
+      "options": [
+        "أن كل المنتجات المخفضة غير قابلة للرد دائماً",
+        "أن الخصم يضمن الإرجاع في كل الحالات",
+        "سياسة الاستبدال والاسترجاع المعلنة وتحيله للمختص عند الضرورة",
+        "أن الأمر متروك لمنسق المنتجات شخصياً"
+      ],
+      "answer": "سياسة الاستبدال والاسترجاع المعلنة وتحيله للمختص عند الضرورة",
+      "explanation": "تطبق السياسة المعلنة والأنظمة بدلاً من الوعود العامة.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "commerce",
+        "retail2025",
+        "sadafco"
+      ]
+    },
+    {
+      "id": 286,
+      "category": "الأسعار والترويج والمبيعات",
+      "question": "أي بطاقة مناسبة إذا كانت العبوة 500 غرام والبطاقة المجاورة تخص 750 غراماً؟",
+      "options": [
+        "البطاقة التي تطابق لون العبوة فقط",
+        "بطاقة واحدة متوسطة السعر للحجمين",
+        "البطاقة الأعلى سعراً احتياطاً",
+        "بطاقة 500 غرام بالرمز والسعر الصحيحين"
+      ],
+      "answer": "بطاقة 500 غرام بالرمز والسعر الصحيحين",
+      "explanation": "الحجم جزء من هوية الصنف ولا يكفي تشابه اسم العلامة.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "commerce",
+        "retail2025",
+        "sadafco"
+      ]
+    },
+    {
+      "id": 287,
+      "category": "الأسعار والترويج والمبيعات",
+      "question": "كيف تُراجع إعلان عرض قبل إزالة المادة الترويجية القديمة؟",
+      "options": [
+        "تكتفي بموافقة أي عميل",
+        "تطابق ألوان الإعلان فقط",
+        "تطابق عنوان الحملة والصنف والمدة والسعر مع التعليمات المعتمدة",
+        "تكتفي بعدد الوحدات في المستودع"
+      ],
+      "answer": "تطابق عنوان الحملة والصنف والمدة والسعر مع التعليمات المعتمدة",
+      "explanation": "الهدف هو صحة الرسالة والتوقيت والبيانات.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "commerce",
+        "retail2025",
+        "sadafco"
+      ]
+    },
+    {
+      "id": 288,
+      "category": "الأسعار والترويج والمبيعات",
+      "question": "عند تبديل بطاقة سعر إلكترونية، ماذا تفعل إن بقيت الشاشة تعرض السعر السابق؟",
+      "options": [
+        "تفترض أن السعر الجديد سيظهر بلا متابعة",
+        "تبلغ عن عدم التزامن وتطبق إجراء التصحيح المصرح",
+        "تكتب فوق الشاشة سعراً من الذاكرة",
+        "تعطل كل البطاقات الأخرى"
+      ],
+      "answer": "تبلغ عن عدم التزامن وتطبق إجراء التصحيح المصرح",
+      "explanation": "البطاقة الإلكترونية تحتاج تأكيد التحديث مثل الورقية.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "commerce",
+        "retail2025",
+        "sadafco"
+      ]
+    },
+    {
+      "id": 289,
+      "category": "التقارير والتنفيذ والمتابعة",
+      "question": "ما المعنى الأساسي لمعرف GTIN في التجارة؟",
+      "options": [
+        "رمز نسبة الخصم على المنتج",
+        "معرف عالمي لصنف تجاري محدد",
+        "رقم وردية الموظف",
+        "معرف موقع الرف داخل المتجر فقط"
+      ],
+      "answer": "معرف عالمي لصنف تجاري محدد",
+      "explanation": "يسمح المعرف بالبحث عن بيانات الصنف وربطه بالسجلات.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "gs1"
+      ]
+    },
+    {
+      "id": 290,
+      "category": "التقارير والتنفيذ والمتابعة",
+      "question": "هل يستطيع المنسق معرفة السعر الدقيق من أرقام GTIN وحدها؟",
+      "options": [
+        "نعم إذا كان الباركود EAN-13",
+        "نعم، الرقم الأول يحدد سعر الجملة",
+        "نعم، آخر رقمين يمثلان السعر",
+        "لا، تُستعلم بيانات السعر من النظام أو المصدر المعتمد"
+      ],
+      "answer": "لا، تُستعلم بيانات السعر من النظام أو المصدر المعتمد",
+      "explanation": "معرف السلعة ليس بطبيعته نصاً يشفّر سعر البيع.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "gs1"
+      ]
+    },
+    {
+      "id": 291,
+      "category": "التقارير والتنفيذ والمتابعة",
+      "question": "وصلت عبوتان لنفس المشروب بسعتين مختلفتين. ما التوقع عند الاستعلام عن GTIN؟",
+      "options": [
+        "المعرف يختلف فقط إذا تغير المورد",
+        "المعرف واحد دائماً لأن العلامة واحدة",
+        "لكل صنف تجاري مختلف معرفه وفق قواعد الترميز",
+        "يتم اختيار المعرف بحسب مكان الرف"
+      ],
+      "answer": "لكل صنف تجاري مختلف معرفه وفق قواعد الترميز",
+      "explanation": "تمييز المتغيرات يتيح تسجيل الكميات والأسعار الصحيحة.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "gs1"
+      ]
+    },
+    {
+      "id": 292,
+      "category": "التقارير والتنفيذ والمتابعة",
+      "question": "اكتشفت في جولة أن سعر المنافس لمنتج مماثل أقل. ما الإجراء المهني؟",
+      "options": [
+        "تنقل منتجات المنافس إلى أسفل الرف",
+        "تخفض أسعار متجرك فوراً",
+        "تنشر بيانات المتجر الداخلية علناً",
+        "توثق الملاحظة وفق سياسة المنشأة وترفعها للمسؤول"
+      ],
+      "answer": "توثق الملاحظة وفق سياسة المنشأة وترفعها للمسؤول",
+      "explanation": "الملاحظة السوقية مادة للتقرير وليست تفويضاً لتعديل الأسعار.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "gs1"
+      ]
+    },
+    {
+      "id": 293,
+      "category": "التقارير والتنفيذ والمتابعة",
+      "question": "عند إعداد تقرير زيارة متجر، ما الذي يساعد في متابعة الملاحظة لاحقاً؟",
+      "options": [
+        "الموقع والوقت والصنف ووصف الخلل وصورة مصرح بها والإجراء",
+        "تسجيل النتيجة دون ذكر المشكلة",
+        "صورة قديمة بلا تحديد تاريخ",
+        "اسم المتجر وحده"
+      ],
+      "answer": "الموقع والوقت والصنف ووصف الخلل وصورة مصرح بها والإجراء",
+      "explanation": "تحديد التفاصيل يسهل التحقق ومتابعة المعالجة.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "gs1"
+      ]
+    },
+    {
+      "id": 294,
+      "category": "التقارير والتنفيذ والمتابعة",
+      "question": "إذا لم يظهر الصنف في تطبيق الترتيب الميداني، كيف تتابع؟",
+      "options": [
+        "تحذف كل أصناف القسم",
+        "تعدل قاعدة البيانات بنفسك دون صلاحية",
+        "تسجله تحت رمز أقرب عبوة",
+        "تتحقق من رمزه وإصدار المخطط وتبلغ الدعم أو المسؤول"
+      ],
+      "answer": "تتحقق من رمزه وإصدار المخطط وتبلغ الدعم أو المسؤول",
+      "explanation": "الرمز الصحيح والمراجعة يمنعان خطأ التقارير.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "gs1"
+      ]
+    },
+    {
+      "id": 295,
+      "category": "التقارير والتنفيذ والمتابعة",
+      "question": "وصلتك تعليمات متضاربة من المتجر وفريق المبيعات حول مساحة العرض المخصصة. ماذا تفعل؟",
+      "options": [
+        "تتبع آخر شخص تحدث إليك دون تحقق",
+        "توثق التعارض وتطلب تعليمات موحدة من المسؤولين المخولين",
+        "تمنح المساحة لمن يقدم خصماً أكبر",
+        "تغير كل الأسعار للتعويض"
+      ],
+      "answer": "توثق التعارض وتطلب تعليمات موحدة من المسؤولين المخولين",
+      "explanation": "التنسيق يحافظ على العقد والمخطط المعتمد.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "gs1"
+      ]
+    },
+    {
+      "id": 296,
+      "category": "التقارير والتنفيذ والمتابعة",
+      "question": "كيف تثبت استكمال عرض إحدى الحملات في تطبيق العمل؟",
+      "options": [
+        "تسجل حالة التنفيذ وتوثق الرف الفعلي وفق متطلبات المنشأة",
+        "تسجل الاكتمال قبل زيارة الموقع",
+        "ترفع صورة لحملة سابقة",
+        "تستخدم صورة متجر آخر"
+      ],
+      "answer": "تسجل حالة التنفيذ وتوثق الرف الفعلي وفق متطلبات المنشأة",
+      "explanation": "التوثيق الفعلي يجعل التقرير موثوقاً.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "gs1"
+      ]
+    },
+    {
+      "id": 297,
+      "category": "التقارير والتنفيذ والمتابعة",
+      "question": "ما فائدة خطة الزيارات الدورية لمنسق المنتجات الميداني؟",
+      "options": [
+        "تغيير موعد الحملة من تلقاء نفسه",
+        "استبدال جميع تقارير المتجر",
+        "إلغاء الاستجابة للنقص الطارئ",
+        "تحديد المتاجر ومواعيد المتابعة وفق الأولويات والاتفاق"
+      ],
+      "answer": "تحديد المتاجر ومواعيد المتابعة وفق الأولويات والاتفاق",
+      "explanation": "الخطة تساعد في متابعة التوفر والعرض عبر المتاجر.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "gs1"
+      ]
+    },
+    {
+      "id": 298,
+      "category": "التقارير والتنفيذ والمتابعة",
+      "question": "عند مراجعة صور قبل وبعد ترتيب الرف، ما الذي يجعل المقارنة أكثر دقة؟",
+      "options": [
+        "تغيير الإضاءة عمداً لإخفاء النقص",
+        "استخدام صورة بعد الترتيب كصورة قبل التنفيذ",
+        "اختيار زاويتين تظهران أصنافاً مختلفة كلياً",
+        "التقاط مساحة العرض نفسها من زاوية متقاربة وتاريخ واضح"
+      ],
+      "answer": "التقاط مساحة العرض نفسها من زاوية متقاربة وتاريخ واضح",
+      "explanation": "المقارنة المتسقة تكشف أثر التنفيذ.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "gs1"
+      ]
+    },
+    {
+      "id": 299,
+      "category": "السلامة والصحة وجودة المنتج",
+      "question": "أثناء تعبئة منتجات مبردة، كيف تقلل زمن وجودها خارج التبريد؟",
+      "options": [
+        "تنقل دفعات مناسبة وتعيد الزائد سريعاً وفق تعليمات التخزين",
+        "تتركه على الأرض إلى نهاية الوردية",
+        "تنقل كل مخزون القسم دفعة واحدة رغم طول التعبئة",
+        "تفتح باب المبرد طوال العمل بلا ضرورة"
+      ],
+      "answer": "تنقل دفعات مناسبة وتعيد الزائد سريعاً وفق تعليمات التخزين",
+      "explanation": "الحد من التعرض خارج ظروف الحفظ المطلوبة يحمي المنتج.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "food",
+        "retail2025",
+        "sadafco"
+      ]
+    },
+    {
+      "id": 300,
+      "category": "السلامة والصحة وجودة المنتج",
+      "question": "قبل ترتيب منتجات غذائية على وحدة عرض، لاحظت أن سطحها غير نظيف. ماذا تفعل؟",
+      "options": [
+        "تستخدم أي مادة دون تعليمات",
+        "تضع عبوات مغلقة عليها وتؤجل النظافة",
+        "تضع غطاء إعلاني فوق الأوساخ",
+        "تطبق إجراء التنظيف المناسب قبل العرض"
+      ],
+      "answer": "تطبق إجراء التنظيف المناسب قبل العرض",
+      "explanation": "جاهزية ونظافة الوحدة جزء من صلاحية العرض.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "food",
+        "retail2025",
+        "sadafco"
+      ]
+    },
+    {
+      "id": 301,
+      "category": "السلامة والصحة وجودة المنتج",
+      "question": "كيف تتصرف إذا وجدت تعليمات على عبوة تمنع تعريضها للشمس وموقعها المقترح بجوار نافذة مشمسة؟",
+      "options": [
+        "تغير كتابة التعليمات",
+        "تخفي التحذير بالبطاقة",
+        "تعرضها لأنها مغلقة",
+        "تختار أو تطلب موقعاً ملائماً وفق تعليمات الحفظ والمخطط"
+      ],
+      "answer": "تختار أو تطلب موقعاً ملائماً وفق تعليمات الحفظ والمخطط",
+      "explanation": "تعليمات المصنع تؤثر في اختيار مكان العرض.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "food",
+        "retail2025",
+        "sadafco"
+      ]
+    },
+    {
+      "id": 302,
+      "category": "السلامة والصحة وجودة المنتج",
+      "question": "عند فحص مبرد العرض، ما البيانات التي تسجلها وفق سياسة المنشأة؟",
+      "options": [
+        "وقت القراءة والحرارة المقاسة وموقع الجهاز وأي انحراف",
+        "اسم المنتج الأكثر مبيعاً",
+        "درجة الحرارة المتوقعة من الذاكرة فقط",
+        "عدد بطاقات التخفيض"
+      ],
+      "answer": "وقت القراءة والحرارة المقاسة وموقع الجهاز وأي انحراف",
+      "explanation": "التسجيل الفعلي يساعد في اكتشاف الانحراف واتخاذ إجراء.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "food",
+        "retail2025",
+        "sadafco"
+      ]
+    },
+    {
+      "id": 303,
+      "category": "السلامة والصحة وجودة المنتج",
+      "question": "كيف تتصرف إذا وجدت حافة معدنية حادة في حامل العرض؟",
+      "options": [
+        "تعزل موقع الخطر وتطلب الصيانة قبل استخدامه",
+        "تضع المنتجات الثقيلة فوقها",
+        "تتركها لأن العملاء لا يلمسونها عادةً",
+        "تغطيها بمواد دعائية دون التحقق"
+      ],
+      "answer": "تعزل موقع الخطر وتطلب الصيانة قبل استخدامه",
+      "explanation": "معالجة الخطر أولى من متابعة العرض.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "food",
+        "retail2025",
+        "sadafco"
+      ]
+    },
+    {
+      "id": 304,
+      "category": "السلامة والصحة وجودة المنتج",
+      "question": "ما الإجراء عند إخراج كرتون التغليف الفارغ من مساحة العرض؟",
+      "options": [
+        "تكديسه أمام أي باب متاح",
+        "إزالته سريعاً إلى موقع مخصص وفق إجراءات المتجر",
+        "دفعه أسفل الرف دون فحص",
+        "تركه بين الأرفف لتسهيل التعبئة التالية"
+      ],
+      "answer": "إزالته سريعاً إلى موقع مخصص وفق إجراءات المتجر",
+      "explanation": "إزالة العبوات الزائدة تحافظ على مسار آمن ومظهر مرتب.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "food",
+        "retail2025",
+        "sadafco"
+      ]
+    },
+    {
+      "id": 305,
+      "category": "خدمة العملاء وسلوك العمل",
+      "question": "عميل يريد مقارنة منتجين ويعتقد أن أي عبوة أكبر أوفر. ما الطريقة الدقيقة للمساعدة؟",
+      "options": [
+        "تستدل من حجم الكرتون دون حساب",
+        "توصي بأحدهما اعتماداً على قربه من الرف",
+        "تؤكد أن الأكبر دائماً أفضل قيمة",
+        "تقارن الكمية والسعر المعروضين وسعر الوحدة إن توفر"
+      ],
+      "answer": "تقارن الكمية والسعر المعروضين وسعر الوحدة إن توفر",
+      "explanation": "القيمة تعتمد على النسبة بين السعر والكمية وتناسب حاجة العميل.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "mihani",
+        "sadafco",
+        "saSkills"
+      ]
+    },
+    {
+      "id": 306,
+      "category": "خدمة العملاء وسلوك العمل",
+      "question": "استفسر عميل عن تعليمات استعمال منتج تختلف عن تقديرك الشخصي. ما المرجع؟",
+      "options": [
+        "معلومات عبوة مشابهة من علامة أخرى",
+        "نصيحة شخصية غير مؤكدة",
+        "طريقة استخدام آخر عميل",
+        "تعليمات الاستخدام المعتمدة على العبوة أو من المصنع"
+      ],
+      "answer": "تعليمات الاستخدام المعتمدة على العبوة أو من المصنع",
+      "explanation": "المعلومات الرسمية للمنتج أكثر موثوقية من التخمين.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "mihani",
+        "sadafco",
+        "saSkills"
+      ]
+    },
+    {
+      "id": 307,
+      "category": "خدمة العملاء وسلوك العمل",
+      "question": "يرى العميل نقصاً في الكمية داخل العبوة ويطلب استبدالها. ماذا تفعل؟",
+      "options": [
+        "تفتح عبوة جديدة أمامه دون سياسة",
+        "تعتبر الأمر غير متعلق بالمنشأة",
+        "تستمع وتوثق الملاحظة وتحيله للإجراء المختص",
+        "تغير وزن العبوة على الملصق"
+      ],
+      "answer": "تستمع وتوثق الملاحظة وتحيله للإجراء المختص",
+      "explanation": "التعامل المنظم مع الشكاوى يحفظ حق العميل ويحمي سجل الجودة.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "mihani",
+        "sadafco",
+        "saSkills"
+      ]
+    },
+    {
+      "id": 308,
+      "category": "خدمة العملاء وسلوك العمل",
+      "question": "سأل العميل عن منتج ظهر في إعلان ولا يعرف موقعه. كيف تتعامل دون تعطيل جولة التعبئة؟",
+      "options": [
+        "تطلب منه انتظار انتهاء جميع المهام",
+        "ترشده إلى الموقع أو الزميل المختص وتنظم العمل بأمان",
+        "تشير لموقع تقريبي دون التأكد",
+        "تترك عربة التعبئة في ممر ضيق وتبتعد"
+      ],
+      "answer": "ترشده إلى الموقع أو الزميل المختص وتنظم العمل بأمان",
+      "explanation": "الخدمة الجيدة متوافقة مع الحفاظ على سلامة الممر.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "mihani",
+        "sadafco",
+        "saSkills"
+      ]
+    },
+    {
+      "id": 309,
+      "category": "مواقف تطبيقية متنوعة",
+      "question": "هناك مساحة عرض مؤجرة وفق اتفاق، ووجدت صنفاً آخر داخلها دون توجيه. ما التصرف؟",
+      "options": [
+        "تزيل بضائع المنافس دون أي تنسيق",
+        "تعتبر المساحة ملكاً شخصياً",
+        "تسجل الملاحظة وتنسق تصحيحها حسب الاتفاق والمخطط",
+        "تضع أسعار منتجك على البضاعة الأخرى"
+      ],
+      "answer": "تسجل الملاحظة وتنسق تصحيحها حسب الاتفاق والمخطط",
+      "explanation": "المنسق يحترم شروط المساحة ويصعد المخالفة للجهة المخولة.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "retail2025"
+      ]
+    },
+    {
+      "id": 310,
+      "category": "مواقف تطبيقية متنوعة",
+      "question": "تبدأ الحملة صباح الغد، والمستلزمات الدعائية لم تصل بعد. كيف تتعامل؟",
+      "options": [
+        "تطبع إعلاناً غير معتمد بسعر تقديري",
+        "تستخدم إعلان منافس بعد تغيير الاسم",
+        "تبلغ مبكراً وتتابع توفر المواد أو البديل المعتمد",
+        "تؤجل الإبلاغ حتى بدء الحملة"
+      ],
+      "answer": "تبلغ مبكراً وتتابع توفر المواد أو البديل المعتمد",
+      "explanation": "التبليغ المبكر يمنح الفريق فرصة تجهيز بديل صحيح.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "retail2025"
+      ]
+    },
+    {
+      "id": 311,
+      "category": "مواقف تطبيقية متنوعة",
+      "question": "أُزيل منتج معروض بسبب استدعاء رسمي، لكن بطاقة الخصم ما زالت في مكانها. ماذا تفعل؟",
+      "options": [
+        "تترك البطاقة حتى نهاية اليوم دائماً",
+        "تضع منتجاً آخر تحتها دون مراجعة",
+        "تنسق إزالة أو تحديث مادة العرض وتوثق توقف التوفر",
+        "تعيد الوحدات المستدعاة لإكمال الحملة"
+      ],
+      "answer": "تنسق إزالة أو تحديث مادة العرض وتوثق توقف التوفر",
+      "explanation": "المادة الترويجية يجب أن تعكس الوضع الحقيقي.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "retail2025"
+      ]
+    },
+    {
+      "id": 312,
+      "category": "مواقف تطبيقية متنوعة",
+      "question": "تم استلام وحدات أكثر من سعة الرف المتاحة. ما القرار الصحيح؟",
+      "options": [
+        "تضع الزائد أمام مخرج الطوارئ",
+        "تزيد الارتفاع إلى أن تدخل جميعها",
+        "تزيل بعض بطاقات الصلاحية لإفساح مساحة",
+        "تعبئ حتى السعة الآمنة وتخزن الزائد وتتبع التدوير"
+      ],
+      "answer": "تعبئ حتى السعة الآمنة وتخزن الزائد وتتبع التدوير",
+      "explanation": "حدود السعة والسلامة تنظمان عملية التعبئة.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "retail2025"
+      ]
+    },
+    {
+      "id": 313,
+      "category": "مواقف تطبيقية متنوعة",
+      "question": "تغيرت عبوة منتج بصرياً وأصبحت تشبه صنفاً آخر. ما الإجراء الوقائي؟",
+      "options": [
+        "إزالة كل بطاقات السعر",
+        "التمييز حسب اللون فقط حتى لو تشابه",
+        "جمع الصنفين تحت نفس الرمز",
+        "مطابقة المعرف ووضع الفصل والبطاقة الصحيحة بين الصنفين"
+      ],
+      "answer": "مطابقة المعرف ووضع الفصل والبطاقة الصحيحة بين الصنفين",
+      "explanation": "الاعتماد على الهوية الدقيقة يمنع خلط الأصناف.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "retail2025"
+      ]
+    },
+    {
+      "id": 314,
+      "category": "مواقف تطبيقية متنوعة",
+      "question": "في متجر مزدحم، طلب منك المشرف تغيير واجهة كبيرة فوراً. كيف تخطط للتنفيذ؟",
+      "options": [
+        "تأجل كل العمل دون إبلاغ",
+        "تنسق العمل بما يحافظ على حركة العملاء وتوفر المنتج وسلامة الموقع",
+        "تغلق مساحة كبيرة بلا تنسيق",
+        "تفك الوحدات كلها دفعة واحدة وسط الممر"
+      ],
+      "answer": "تنسق العمل بما يحافظ على حركة العملاء وتوفر المنتج وسلامة الموقع",
+      "explanation": "التنظيم يوازن بين موعد التنفيذ وتجربة العميل.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sadafco",
+        "mihani",
+        "retail2025"
+      ]
+    },
+    {
+      "id": 315,
+      "category": "قراءة المخططات والأشكال",
+      "question": "أمامك مخطط معتمد لموقع ترويجي وصورة تنفيذ. أي صنف تجاوز مساحته المخصصة؟",
+      "options": [
+        "ج",
+        "ب",
+        "أ",
+        "لم يتجاوز أي صنف"
+      ],
+      "answer": "ج",
+      "explanation": "الصنف ج دخل المساحة المخصصة للصنف أ.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sudanexam",
+        "sudanpdf",
+        "retail2025",
+        "saSkills"
+      ],
+      "diagram": [
+        {
+          "type": "shelf",
+          "title": "المطلوب",
+          "rows": [
+            [
+              "أ",
+              "أ",
+              "ب",
+              "ب",
+              "ج",
+              "ج"
+            ]
+          ],
+          "groups": [
+            2,
+            4
+          ]
+        },
+        {
+          "type": "shelf",
+          "title": "التنفيذ",
+          "rows": [
+            [
+              "أ",
+              "ج",
+              "ب",
+              "ب",
+              "ج",
+              "ج"
+            ]
+          ],
+          "groups": [
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": 316,
+      "category": "قراءة المخططات والأشكال",
+      "question": "أي ترتيب يساعد أكثر على رؤية كل نكهة من ثلاث نكهات على الرف الأوسط بمستوى النظر؟",
+      "options": [
+        "لا تظهر أي نكهة في الرف الأوسط",
+        "الترتيب 1",
+        "الترتيبان متطابقان",
+        "الترتيب 2"
+      ],
+      "answer": "الترتيب 1",
+      "explanation": "الترتيب 1 يوزع كل نكهة على المستويات الثلاثة، أما الثاني فيخصص مستوى لكل نكهة.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sudanexam",
+        "sudanpdf",
+        "retail2025",
+        "saSkills"
+      ],
+      "diagram": [
+        {
+          "type": "shelf",
+          "title": "الترتيب 1",
+          "rows": [
+            [
+              "أ",
+              "ب",
+              "ج"
+            ],
+            [
+              "أ",
+              "ب",
+              "ج"
+            ],
+            [
+              "أ",
+              "ب",
+              "ج"
+            ]
+          ],
+          "groups": []
+        },
+        {
+          "type": "shelf",
+          "title": "الترتيب 2",
+          "rows": [
+            [
+              "أ",
+              "أ",
+              "أ"
+            ],
+            [
+              "ب",
+              "ب",
+              "ب"
+            ],
+            [
+              "ج",
+              "ج",
+              "ج"
+            ]
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "id": 317,
+      "category": "قراءة المخططات والأشكال",
+      "question": "أي دفعة تبقى في مقدمة العرض إذا قررت المنشأة تدوير الدفعات حسب انتهاء الصلاحية وكانت الثلاث جميعها صالحة؟",
+      "options": [
+        "الدفعات متساوية",
+        "ج",
+        "أ",
+        "ب"
+      ],
+      "answer": "ج",
+      "explanation": "11 يوليو أسبق من 18 و27 يوليو.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sudanexam",
+        "sudanpdf",
+        "retail2025",
+        "saSkills"
+      ],
+      "diagram": [
+        {
+          "type": "dates",
+          "items": [
+            {
+              "label": "أ",
+              "date": "18 يوليو"
+            },
+            {
+              "label": "ب",
+              "date": "27 يوليو"
+            },
+            {
+              "label": "ج",
+              "date": "11 يوليو"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 318,
+      "category": "قراءة المخططات والأشكال",
+      "question": "في هذا العرض يوجد موضعان فارغان. ما مجموع الواجهات المطلوب بعد الاستكمال؟",
+      "options": [
+        "5 واجهات",
+        "4 واجهات",
+        "6 واجهات",
+        "8 واجهات"
+      ],
+      "answer": "6 واجهات",
+      "explanation": "أربع وحدات معروضة وموضعان فارغان؛ المجموع ست واجهات.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sudanexam",
+        "sudanpdf",
+        "retail2025",
+        "saSkills"
+      ],
+      "diagram": [
+        {
+          "type": "shelf",
+          "title": "عرض الحملة",
+          "rows": [
+            [
+              "أ",
+              "أ",
+              "",
+              "ب",
+              "ب",
+              ""
+            ]
+          ],
+          "groups": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": 319,
+      "category": "قراءة المخططات والأشكال",
+      "question": "أي بطاقة تعريف ينبغي نقلها إلى المنتج المعروض؟",
+      "options": [
+        "SKU 872",
+        "SKU 782",
+        "SKU 827",
+        "SKU 728"
+      ],
+      "answer": "SKU 728",
+      "explanation": "يجب مطابقة رقم الصنف كاملاً وليس الاكتفاء بتشابه الأرقام.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sudanexam",
+        "sudanpdf",
+        "retail2025",
+        "saSkills"
+      ],
+      "diagram": [
+        {
+          "type": "shelf",
+          "title": "المنتج المعروض",
+          "rows": [
+            [
+              "ب"
+            ]
+          ],
+          "groups": []
+        },
+        {
+          "type": "sign",
+          "text": "SKU 728"
+        },
+        {
+          "type": "tags",
+          "items": [
+            "SKU 782",
+            "SKU 872",
+            "SKU 728",
+            "SKU 827"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 320,
+      "category": "قراءة المخططات والأشكال",
+      "question": "أي توزيع في هذا المثال يوضح التوازن حول القطعة المركزية؟",
+      "options": [
+        "لا توجد قطعة مركزية",
+        "التوزيع 2",
+        "كلاهما",
+        "التوزيع 1"
+      ],
+      "answer": "التوزيع 2",
+      "explanation": "التوزيع 2 يضع عدد وحدات مماثلاً على الجانبين.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sudanexam",
+        "sudanpdf",
+        "retail2025",
+        "saSkills"
+      ],
+      "diagram": [
+        {
+          "type": "shelf",
+          "title": "التوزيع 1",
+          "rows": [
+            [
+              "أ",
+              "",
+              "محوري",
+              "أ",
+              "أ"
+            ]
+          ],
+          "groups": []
+        },
+        {
+          "type": "shelf",
+          "title": "التوزيع 2",
+          "rows": [
+            [
+              "أ",
+              "أ",
+              "محوري",
+              "أ",
+              "أ"
+            ]
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "id": 321,
+      "category": "قراءة المخططات والأشكال",
+      "question": "أي رف في هذا المثال يحتوي على جميع الأصناف الثلاثة معاً؟",
+      "options": [
+        "لا يوجد رف يضم الثلاثة",
+        "الرف العلوي",
+        "الرف الأوسط",
+        "الرف السفلي"
+      ],
+      "answer": "الرف الأوسط",
+      "explanation": "الرف الأوسط يعرض أ وب وج معاً.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sudanexam",
+        "sudanpdf",
+        "retail2025",
+        "saSkills"
+      ],
+      "diagram": [
+        {
+          "type": "shelf",
+          "title": "من أعلى إلى أسفل",
+          "rows": [
+            [
+              "أ",
+              "أ",
+              "ب"
+            ],
+            [
+              "أ",
+              "ب",
+              "ج"
+            ],
+            [
+              "ب",
+              "ب",
+              "ج"
+            ]
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "id": 322,
+      "category": "قراءة المخططات والأشكال",
+      "question": "مقارنة بالترتيب المطلوب، أي صنف في العرض الحالي يحتاج إلى تقليل عدد واجهاته؟",
+      "options": [
+        "أ",
+        "ج",
+        "ب",
+        "جميع الأصناف"
+      ],
+      "answer": "ب",
+      "explanation": "ب له ثلاث واجهات في الواقع، بينما المخطط يخصص له واجهتين.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sudanexam",
+        "sudanpdf",
+        "retail2025",
+        "saSkills"
+      ],
+      "diagram": [
+        {
+          "type": "shelf",
+          "title": "المطلوب",
+          "rows": [
+            [
+              "أ",
+              "أ",
+              "ب",
+              "ب",
+              "ج"
+            ]
+          ],
+          "groups": [
+            2,
+            4
+          ]
+        },
+        {
+          "type": "shelf",
+          "title": "الواقع",
+          "rows": [
+            [
+              "أ",
+              "ب",
+              "ب",
+              "ب",
+              "ج"
+            ]
+          ],
+          "groups": [
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": 323,
+      "category": "قراءة المخططات والأشكال",
+      "question": "سعر العبوة غير المخفضة هو 18 ريالاً قبل الحملة. وفق بطاقة العرض، ما السعر الذي يجب التأكد من تطبيقه خلال فترة التخفيض؟",
+      "options": [
+        "32 ريالاً",
+        "4 ريالات",
+        "14 ريالاً",
+        "18 ريالاً"
+      ],
+      "answer": "14 ريالاً",
+      "explanation": "السعر بعد التخفيض هو 14، أما الفرق 4 ريالات.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sudanexam",
+        "sudanpdf",
+        "retail2025",
+        "saSkills"
+      ],
+      "diagram": [
+        {
+          "type": "shelf",
+          "title": "المنتج المخفض",
+          "rows": [
+            [
+              "أ"
+            ]
+          ],
+          "groups": []
+        },
+        {
+          "type": "tags",
+          "items": [
+            "قبل: 18 ريالاً",
+            "بعد: 14 ريالاً"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 324,
+      "category": "قراءة المخططات والأشكال",
+      "question": "أي صف يحتاج إلى إضافة فاصل بين صنفين وفق المخطط الموضح؟",
+      "options": [
+        "لا توجد أصناف مختلفة",
+        "كلاهما يحتوي فواصل في نفس المواضع",
+        "المخطط المعتمد",
+        "العرض الفعلي"
+      ],
+      "answer": "العرض الفعلي",
+      "explanation": "المخطط يبين موقع الفصل، والعرض الفعلي لا يحتوي الفاصل المحدد.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sudanexam",
+        "sudanpdf",
+        "retail2025",
+        "saSkills"
+      ],
+      "diagram": [
+        {
+          "type": "shelf",
+          "title": "المخطط المعتمد",
+          "rows": [
+            [
+              "أ",
+              "أ",
+              "ب",
+              "ب"
+            ]
+          ],
+          "groups": [
+            2
+          ]
+        },
+        {
+          "type": "shelf",
+          "title": "العرض الفعلي",
+          "rows": [
+            [
+              "أ",
+              "أ",
+              "ب",
+              "ب"
+            ]
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "id": 325,
+      "category": "قراءة المخططات والأشكال",
+      "question": "المخطط يخصص ثلاث واجهات للصنف أ، لكن العرض يحتوي على أربع واجهات له. أي موضع للصنف ب يحتاج إلى استعادته؟",
+      "options": [
+        "موضع ج الأخير",
+        "موضع أ الأول",
+        "موضع ب الأول بعد الفاصل",
+        "لا يوجد أي تغيير"
+      ],
+      "answer": "موضع ب الأول بعد الفاصل",
+      "explanation": "المنتج أ احتل أول خانة بعد الفاصل المخصص لب.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sudanexam",
+        "sudanpdf",
+        "retail2025",
+        "saSkills"
+      ],
+      "diagram": [
+        {
+          "type": "shelf",
+          "title": "المخطط",
+          "rows": [
+            [
+              "أ",
+              "أ",
+              "أ",
+              "ب",
+              "ب",
+              "ج"
+            ]
+          ],
+          "groups": [
+            3,
+            5
+          ]
+        },
+        {
+          "type": "shelf",
+          "title": "التنفيذ",
+          "rows": [
+            [
+              "أ",
+              "أ",
+              "أ",
+              "أ",
+              "ب",
+              "ج"
+            ]
+          ],
+          "groups": [
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": 326,
+      "category": "قراءة المخططات والأشكال",
+      "question": "ما نوع أداة العرض المشار إليها بالرمز ج في هذه المجموعة؟",
+      "options": [
+        "لوحة عنوان القسم",
+        "فاصل الرف",
+        "عربة تعبئة",
+        "بطاقة عرض بارزة"
+      ],
+      "answer": "فاصل الرف",
+      "explanation": "الفاصل عنصر يفصل المساحات بين صنفين داخل وحدة العرض.",
+      "relevance": "core",
+      "sourceType": "adapted_from_training_references",
+      "sourceIds": [
+        "sudanexam",
+        "sudanpdf",
+        "retail2025",
+        "saSkills"
+      ],
+      "diagram": [
+        {
+          "type": "equipment",
+          "items": [
+            {
+              "label": "أ",
+              "kind": "header"
+            },
+            {
+              "label": "ب",
+              "kind": "talker"
+            },
+            {
+              "label": "ج",
+              "kind": "divider"
+            },
+            {
+              "label": "د",
+              "kind": "cart"
+            }
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "sources": {
+    "classification": {
+      "title": "الهيئة العامة للإحصاء – التصنيف السعودي الموحد للمهن، ص 87",
+      "kind": "official_profession",
+      "url": "https://stats.gov.sa/sites/default/files/Report_GAStat%20Unified%20Saudi%20Occupational%20Classification_Arabic_V1.pdf#page=87"
+    },
+    "saSkills": {
+      "title": "وزارة الموارد البشرية – قاموس مهارات تجارة الجملة والتجزئة، عرض المنتجات (ص 128)",
+      "kind": "official_sector_framework",
+      "url": "https://www.hrsd.gov.sa/sites/default/files/2025-02/Wholesale%20and%20Retail%20Sector%20Skills%20Dictionary_EN.pdf#page=129"
+    },
+    "numeracy": {
+      "title": "وزارة الموارد البشرية – قاموس مهارات التجزئة، المهارات الحسابية",
+      "kind": "official_sector_framework",
+      "url": "https://www.hrsd.gov.sa/sites/default/files/2025-02/Wholesale%20and%20Retail%20Sector%20Skills%20Dictionary_EN.pdf"
+    },
+    "pacc": {
+      "title": "الاعتماد المهني – الأسئلة الشائعة لبرنامج الفحص المهني",
+      "kind": "official_program",
+      "url": "https://pacc.sa/knowledgecenter?lang=en&program=svp"
+    },
+    "mihani": {
+      "title": "مِهني – نماذج تدريب منسق منتجات (منصة مستقلة)",
+      "kind": "public_training",
+      "url": "https://mihani-training.netlify.app/professions/product_merchandiser/"
+    },
+    "sudanexam": {
+      "title": "منصة اعتماد للتدريب المهني – نماذج منسق منتجات (مستقلة)",
+      "kind": "public_training",
+      "url": "https://sudanexam.com/exam/524201"
+    },
+    "sudanpdf": {
+      "title": "منصة اعتماد – الملف المجاني لعشرة أسئلة نموذجية (مستقلة)",
+      "kind": "public_training",
+      "url": "https://sudanexam.com/pdf/524201.pdf"
+    },
+    "sadafco": {
+      "title": "سدافكو – الوصف الوظيفي المنشور لمنسق منتجات",
+      "kind": "employer_role",
+      "url": "https://careers.sadafco.com/en/saudi-arabia/jobs/merchandiser-1100092804/"
+    },
+    "retail2025": {
+      "title": "السجل الأسترالي للتدريب – إعداد عروض المنتجات SIRRMER001 (مرجع مهني مقارن)",
+      "kind": "international_training",
+      "url": "https://training.gov.au/TrainingComponentFiles/SIR/SIRRMER001_R1.pdf"
+    },
+    "food": {
+      "title": "السجل الأسترالي للتدريب – عرض المنتجات الغذائية SIRRMER002 (مرجع مهني مقارن)",
+      "kind": "international_training",
+      "url": "https://training.gov.au/training/details/SIRRMER002/qualdetails"
+    },
+    "commerce": {
+      "title": "وزارة التجارة السعودية – ضوابط العروض والتخفيضات",
+      "kind": "official_regulation",
+      "url": "https://mc.gov.sa/ar/mediacenter/News/Pages/28-02-24-01.aspx"
+    },
+    "gs1": {
+      "title": "GS1 – تعريف معرف الصنف التجاري GTIN",
+      "kind": "industry_standard",
+      "url": "https://support.gs1.org/support/solutions/articles/43000734404-what-is-the-global-trade-item-number-gtin-"
+    },
+    "gs1barcode": {
+      "title": "GS1 – باركود تعريف الصنف التجاري",
+      "kind": "industry_standard",
+      "url": "https://support.gs1.org/support/solutions/articles/43000734137-what-is-the-gs1-barcode-commonly-used-for-trade-item-identification-"
+    }
+  },
+  "review": {
+    "date": "2026-12-22",
+    "scope": "مراجعة المحتوى وملاءمته للمهنة، ولا تثبت المطابقة مع الاختبار الرسمي",
+    "originalCount": 254,
+    "additionalCount": 72,
+    "mathChecked": 120,
+    "officialExamVerified": false,
+    "method": "تدقيق المحاور المهنية، فحص التمارين الحسابية مستقلاً، تصنيف المهارات الأساسية والمساندة، وتوثيق مرجع لكل سؤال. جميع الأسئلة أصلية أو معاد صياغتها وليست نقلاً حرفياً."
+  }
 }
