@@ -39,3 +39,5 @@
 @media(max-width:390px){.visual{padding:8px}.shelf-row{gap:3px;padding:6px 1px 0}.shelf-slot.group{padding-right:2px}.packet b{font-size:14px}.diagram-cards{gap:6px}.diagram-mini{padding:5px}}
 @media print{.visual{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
 
+
+.source-details{border-top:1px solid #c7e5e0;margin-top:12px;padding-top:10px;font-size:12px;color:var(--muted)}summary{cursor:pointer}.source-details ul,.reference-list{padding-right:18px;line-height:1.7;font-size:13px}.source-details li,.reference-list li{margin:7px 0}.source-details small{display:block;margin-top:8px}
